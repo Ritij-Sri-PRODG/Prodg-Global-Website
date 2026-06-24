@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Request a Quote | RFQ Form | PRODG Global India Export</title>
+  <meta name="description" content="Submit an export enquiry to PRODG Global. Get a custom quote for spices, teas, frozen produce, rice, honey, and more. APEDA certified B2B exporter from India." />
+  <meta name="keywords" content="Indian export RFQ, request quote Indian exporter, B2B food export enquiry India, PRODG Global contact, Indian spice exporter quote, wholesale Indian products" />
+  <link rel="canonical" href="https://prodgglobal.com/contact.html" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: { colors: { navy: { DEFAULT: '#0B1F3A', dark: '#071528' }, gold: { DEFAULT: '#C9A84C' }, cream: '#FAF7F2' }, fontFamily: { display: ['Cormorant Garamond','serif'], sans: ['DM Sans','sans-serif'], head: ['Bebas Neue','cursive'] } } }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* Form styles */
+    .rfq-label {
+      display: block; font-size: 0.8rem; font-weight: 600; color: #0B1F3A;
+      letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 6px;
+    }
+    .rfq-label .req { color: #C9A84C; margin-left: 2px; }
+
+    .rfq-input, .rfq-select, .rfq-textarea {
+      width: 100%; padding: 11px 14px;
+      border: 1.5px solid #d1ccc2; border-radius: 6px;
+      background: #fff; color: #0B1F3A; font-size: 0.9rem;
+      font-family: 'DM Sans', sans-serif;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      outline: none;
+    }
+    .rfq-input:focus, .rfq-select:focus, .rfq-textarea:focus {
+      border-color: #C9A84C; box-shadow: 0 0 0 3px rgba(201,168,76,0.15);
+    }
+    .rfq-input.error, .rfq-select.error, .rfq-textarea.error {
+      border-color: #e53e3e; box-shadow: 0 0 0 3px rgba(229,62,62,0.12);
+    }
+    .rfq-select { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23C9A84C' stroke-width='2.5'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 38px; }
+    .rfq-textarea { resize: vertical; min-height: 120px; }
+    .rfq-hint { font-size: 0.75rem; color: #9ca3af; margin-top: 4px; }
+    .rfq-error-msg { font-size: 0.75rem; color: #e53e3e; margin-top: 4px; display: none; }
+    .rfq-error-msg.visible { display: block; }
+
+    /* Contact info cards */
+    .contact-card {
+      background: rgba(201,168,76,0.07); border: 1px solid rgba(201,168,76,0.2);
+      border-radius: 10px; padding: 20px 22px;
+      display: flex; align-items: flex-start; gap: 14px;
+    }
+    .contact-icon { width: 40px; height: 40px; border-radius: 8px; background: rgba(201,168,76,0.15); flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+
+    /* Step process */
+    .process-step { display: flex; align-items: flex-start; gap: 16px; }
+    .step-num { width: 36px; height: 36px; border-radius: 50%; background: #C9A84C; color: #0B1F3A; font-weight: 700; font-size: 0.85rem; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+
+    /* Success overlay */
+    #formSuccess { display: none; }
+    #formSuccess.visible { display: flex; }
+  </style>
+</head>
+<body>
+
+<!-- PAGE LOADER -->
+<div id="pageLoader" aria-hidden="true">
+  <img src="logo.png" alt="" class="loader-logo h-16 w-auto object-contain mb-2" onerror="this.style.display='none'" />
+  <div class="text-gold font-head tracking-widest text-sm mt-2" style="font-family:'Bebas Neue',cursive;letter-spacing:0.25em">PRODG GLOBAL</div>
+  <div class="loader-bar-track"><div class="loader-bar-fill"></div></div>
+</div>
+
+<!-- CUSTOM CURSOR (desktop only) -->
+<div class="cursor-ring" aria-hidden="true"></div>
+<div class="cursor-dot"  aria-hidden="true"></div>
+
+<!-- WhatsApp Float -->
+<a href="https://wa.me/919573212344?text=Hello%2C%20I%20am%20interested%20in%20your%20export%20products." target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- NAVBAR -->
+<nav id="navbar" class="nav-solid fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-3">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between gap-4">
+    <a href="index.html" class="flex-shrink-0 flex items-center gap-2">
+  <img src="logo.png" alt="PRODG Global" class="h-10 w-auto object-contain" />
+</a>
+    <div class="hidden lg:flex items-center gap-5 xl:gap-7">
+      <a href="index.html"        class="text-white/80 hover:text-gold text-sm font-medium transition-colors">Home</a>
+      <a href="products.html"     class="text-white/80 hover:text-gold text-sm font-medium transition-colors">Products</a>
+      <a href="capabilities.html" class="text-white/80 hover:text-gold text-sm font-medium transition-colors">Capabilities</a>
+      <a href="markets.html"      class="text-white/80 hover:text-gold text-sm font-medium transition-colors">Markets</a>
+      <a href="brands.html"       class="text-white/80 hover:text-gold text-sm font-medium transition-colors">Our Brands</a>
+      <a href="about.html"        class="text-white/80 hover:text-gold text-sm font-medium transition-colors">About</a>
+      <a href="blog.html"         class="text-white/80 hover:text-gold text-sm font-medium transition-colors">Blog</a>
+    </div>
+    <div class="flex items-center gap-2 sm:gap-3">
+      <a href="contact.html" class="bg-navy text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded hover:opacity-90 whitespace-nowrap">Request Quote</a>
+      <button id="mobileMenuBtn" class="lg:hidden text-white p-1.5 rounded" aria-label="Toggle menu" aria-expanded="false">
+        <svg class="icon-open" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg class="icon-close hidden" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="hidden lg:hidden border-t border-white/10 mt-2" style="background:#071528">
+    <div class="max-w-7xl mx-auto px-6 py-5 grid grid-cols-2 gap-y-4 gap-x-6">
+      <a href="index.html"        class="text-white/80 text-sm font-medium hover:text-gold">Home</a>
+      <a href="products.html"     class="text-white/80 text-sm font-medium hover:text-gold">Products</a>
+      <a href="capabilities.html" class="text-white/80 text-sm font-medium hover:text-gold">Capabilities</a>
+      <a href="markets.html"      class="text-white/80 text-sm font-medium hover:text-gold">Markets</a>
+      <a href="brands.html"       class="text-white/80 text-sm font-medium hover:text-gold">Our Brands</a>
+      <a href="about.html"        class="text-white/80 text-sm font-medium hover:text-gold">About</a>
+      <a href="blog.html"         class="text-white/80 text-sm font-medium hover:text-gold">Blog</a>
+      <a href="contact.html"      class="text-gold text-sm font-semibold">Request Quote →</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!--  PAGE HERO                                                         -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<section class="page-hero" style="position:relative;overflow:hidden;background:linear-gradient(135deg,#071528 0%,#0B1F3A 70%,#122030 100%)">
+  <img src="https://images.unsplash.com/photo-1423666639041-f56000c27a9a?w=1600&q=70" alt="" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.30;z-index:0" loading="eager" decoding="async" />
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+    <div class="inline-flex items-center gap-2 mb-5" style="background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.3);padding:5px 16px;border-radius:20px">
+      <span style="color:#C9A84C;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;font-weight:600">Export Enquiry</span>
+    </div>
+    <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-5">
+      Let's Build Your<br/><span class="text-gold">Import Pipeline</span>
+    </h1>
+    <p class="text-white/70 text-lg max-w-2xl mx-auto leading-relaxed">
+      Submit your requirements below. Our export team responds within 24 business hours with pricing, availability, and a tailored commercial proposal.
+    </p>
+    <!-- Trust signals -->
+    <div class="flex flex-wrap justify-center gap-6 mt-8 text-sm text-white/50">
+      <span class="flex items-center gap-2"><span class="text-gold">✓</span> Response within 24 hours</span>
+      <span class="flex items-center gap-2"><span class="text-gold">✓</span> No commitment required</span>
+      <span class="flex items-center gap-2"><span class="text-gold">✓</span> Free samples available</span>
+      <span class="flex items-center gap-2"><span class="text-gold">✓</span> APEDA · FSSAI · IEC certified</span>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!--  MAIN CONTENT: FORM + SIDEBAR                                      -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<section class="py-16 bg-cream">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="grid lg:grid-cols-3 gap-12 items-start">
+
+      <!-- ─── RFQ FORM (2/3 width) ─── -->
+      <div class="lg:col-span-2">
+        <div class="bg-white rounded-2xl shadow-lg p-8 sm:p-10 fade-in">
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-navy mb-2">Request for Quotation</h2>
+          <p class="text-gray-500 text-sm mb-8">Fields marked <span class="text-gold font-semibold">*</span> are required. The more detail you provide, the more accurate our quote will be.</p>
+
+          <!-- FormSubmit.co form — sends to hey@prodgglobal.com -->
+          <form id="rfqForm"
+                action="https://formsubmit.co/hey@prodgglobal.com"
+                method="POST"
+                novalidate>
+
+            <!-- FormSubmit hidden config -->
+            <input type="hidden" name="_subject"  value="New Export RFQ from PRODG Global Website" />
+            <input type="hidden" name="_next"     value="https://prodgglobal.com/contact.html?success=1" />
+            <input type="hidden" name="_captcha"  value="false" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="text"   name="_honey"    style="display:none" tabindex="-1" autocomplete="off" />
+
+            <!-- SECTION 1: Contact Info -->
+            <div class="mb-8">
+              <div class="flex items-center gap-3 mb-5">
+                <div class="w-7 h-7 rounded-full bg-gold flex items-center justify-center text-navy font-bold text-xs flex-shrink-0">1</div>
+                <h3 class="font-semibold text-navy text-base">Your Contact Details</h3>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label class="rfq-label" for="fullName">Full Name <span class="req">*</span></label>
+                  <input class="rfq-input" type="text" id="fullName" name="Full Name" placeholder="John Smith" required autocomplete="name" />
+                  <p class="rfq-error-msg" id="err-fullName">Please enter your full name.</p>
+                </div>
+                <div>
+                  <label class="rfq-label" for="company">Company / Organisation <span class="req">*</span></label>
+                  <input class="rfq-input" type="text" id="company" name="Company" placeholder="Acme Imports Ltd." required autocomplete="organization" />
+                  <p class="rfq-error-msg" id="err-company">Please enter your company name.</p>
+                </div>
+                <div>
+                  <label class="rfq-label" for="email">Business Email <span class="req">*</span></label>
+                  <input class="rfq-input" type="email" id="email" name="Email" placeholder="john@acmeimports.com" required autocomplete="email" />
+                  <p class="rfq-error-msg" id="err-email">Please enter a valid email address.</p>
+                </div>
+                <div>
+                  <label class="rfq-label" for="phone">Phone / WhatsApp <span class="req">*</span></label>
+                  <input class="rfq-input" type="tel" id="phone" name="Phone / WhatsApp" placeholder="+1 555 000 0000" required autocomplete="tel" />
+                  <p class="rfq-hint">Include country code for WhatsApp callback</p>
+                  <p class="rfq-error-msg" id="err-phone">Please enter your phone number.</p>
+                </div>
+                <div class="sm:col-span-2">
+                  <label class="rfq-label" for="country">Your Country <span class="req">*</span></label>
+                  <select class="rfq-select" id="country" name="Country" required>
+                    <option value="">— Select destination country —</option>
+                    <optgroup label="Middle East &amp; GCC">
+                      <option>United Arab Emirates</option>
+                      <option>Saudi Arabia</option>
+                      <option>Kuwait</option>
+                      <option>Qatar</option>
+                      <option>Bahrain</option>
+                      <option>Oman</option>
+                    </optgroup>
+                    <optgroup label="Europe">
+                      <option>United Kingdom</option>
+                      <option>Germany</option>
+                      <option>France</option>
+                      <option>Netherlands</option>
+                      <option>Italy</option>
+                      <option>Spain</option>
+                      <option>Sweden</option>
+                      <option>Poland</option>
+                    </optgroup>
+                    <optgroup label="Asia-Pacific">
+                      <option>Australia</option>
+                      <option>New Zealand</option>
+                      <option>Singapore</option>
+                      <option>Malaysia</option>
+                      <option>Japan</option>
+                      <option>South Korea</option>
+                    </optgroup>
+                    <optgroup label="Americas">
+                      <option>United States</option>
+                      <option>Canada</option>
+                      <option>Brazil</option>
+                    </optgroup>
+                    <optgroup label="Africa">
+                      <option>South Africa</option>
+                      <option>Kenya</option>
+                      <option>Nigeria</option>
+                      <option>Ethiopia</option>
+                    </optgroup>
+                    <optgroup label="South Asia">
+                      <option>Bangladesh</option>
+                      <option>Nepal</option>
+                      <option>Sri Lanka</option>
+                    </optgroup>
+                    <option>Other (specify in message)</option>
+                  </select>
+                  <p class="rfq-error-msg" id="err-country">Please select your country.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="border-t border-gray-100 mb-8"></div>
+
+            <!-- SECTION 2: Product Requirements -->
+            <div class="mb-8">
+              <div class="flex items-center gap-3 mb-5">
+                <div class="w-7 h-7 rounded-full bg-gold flex items-center justify-center text-navy font-bold text-xs flex-shrink-0">2</div>
+                <h3 class="font-semibold text-navy text-base">Product Requirements</h3>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label class="rfq-label" for="category">Product Category <span class="req">*</span></label>
+                  <select class="rfq-select" id="category" name="Product Category" required>
+                    <option value="">— Select category —</option>
+                    <option>Fresh &amp; Frozen Fruits / Vegetables</option>
+                    <option>Teas &amp; Herbal Beverages</option>
+                    <option>Rice &amp; Grains</option>
+                    <option>Honey &amp; Natural Sweeteners (Jaggery)</option>
+                    <option>Spices &amp; Condiments</option>
+                    <option>Soya &amp; Plant Protein</option>
+                    
+                    <option>Hair Extensions &amp; Beauty</option>
+                    <option>ChitChatChai — Brand Distribution</option>
+                    <option>KISSS Beverages — Brand Distribution</option>
+                    <option>Multiple Categories</option>
+                    <option>Other</option>
+                  </select>
+                  <p class="rfq-error-msg" id="err-category">Please select a product category.</p>
+                </div>
+                <div>
+                  <label class="rfq-label" for="specificProduct">Specific Product(s)</label>
+                  <input class="rfq-input" type="text" id="specificProduct" name="Specific Product" placeholder="e.g. Teja S17 Chilli Powder, Basmati 1121" />
+                  <p class="rfq-hint">As specific as possible helps us quote accurately</p>
+                </div>
+                <div>
+                  <label class="rfq-label" for="quantity">Quantity Required <span class="req">*</span></label>
+                  <input class="rfq-input" type="text" id="quantity" name="Quantity" placeholder="e.g. 5 MT, 500 cartons, 2 FCL" required />
+                  <p class="rfq-error-msg" id="err-quantity">Please enter an approximate quantity.</p>
+                </div>
+                <div>
+                  <label class="rfq-label" for="packaging">Packaging Preference</label>
+                  <select class="rfq-select" id="packaging" name="Packaging Preference">
+                    <option value="">— Select preferred format —</option>
+                    <option>Retail / Consumer packs (100g–1kg)</option>
+                    <option>Foodservice / Bulk (5kg–25kg)</option>
+                    <option>Industrial bulk (25kg+ bags / IBC)</option>
+                    <option>Private label (your brand, our product)</option>
+                    <option>OEM / White label</option>
+                    <option>As per buyer specification</option>
+                    <option>No preference — advise best format</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="rfq-label" for="targetPrice">Target Price (optional)</label>
+                  <input class="rfq-input" type="text" id="targetPrice" name="Target Price" placeholder="e.g. USD 1.20/kg CIF Dubai" />
+                  <p class="rfq-hint">Helps us tailor grade and packaging to your budget</p>
+                </div>
+                <div>
+                  <label class="rfq-label" for="destinationPort">Destination Port</label>
+                  <input class="rfq-input" type="text" id="destinationPort" name="Destination Port" placeholder="e.g. Port of Jebel Ali, Felixstowe" />
+                </div>
+                <div>
+                  <label class="rfq-label" for="incoterm">Preferred Incoterm</label>
+                  <select class="rfq-select" id="incoterm" name="Preferred Incoterm">
+                    <option value="">— Select incoterm —</option>
+                    <option>EXW (Ex Works)</option>
+                    <option>FOB (Free on Board)</option>
+                    <option>CIF (Cost Insurance Freight)</option>
+                    <option>DAP (Delivered at Place)</option>
+                    <option>CFR (Cost and Freight)</option>
+                    <option>No preference — please advise</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="rfq-label" for="certificates">Certificates Required</label>
+                  <select class="rfq-select" id="certificates" name="Certificates Required">
+                    <option value="">— Select if applicable —</option>
+                    <option>Phytosanitary Certificate</option>
+                    <option>Certificate of Origin</option>
+                    <option>Halal Certificate</option>
+                    <option>Organic Certification</option>
+                    <option>APEDA / FSSAI Certificate</option>
+                    <option>Lab Analysis / COA</option>
+                    <option>All standard export documents</option>
+                    <option>Multiple — will specify in message</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="border-t border-gray-100 mb-8"></div>
+
+            <!-- SECTION 3: Additional Info -->
+            <div class="mb-8">
+              <div class="flex items-center gap-3 mb-5">
+                <div class="w-7 h-7 rounded-full bg-gold flex items-center justify-center text-navy font-bold text-xs flex-shrink-0">3</div>
+                <h3 class="font-semibold text-navy text-base">Additional Information</h3>
+              </div>
+              <div class="space-y-5">
+                <div>
+                  <label class="rfq-label" for="message">Message / Special Requirements</label>
+                  <textarea class="rfq-textarea" id="message" name="Message" placeholder="Share any specific quality grades, certifications needed, delivery timeline, frequency of orders, or any other requirements. The more detail, the better our proposal."></textarea>
+                </div>
+                <div>
+                  <label class="rfq-label" for="howFound">How did you find us?</label>
+                  <select class="rfq-select" id="howFound" name="How did you find us">
+                    <option value="">— Select source —</option>
+                    <option>Google Search</option>
+                    <option>Trade Show / Exhibition</option>
+                    <option>LinkedIn</option>
+                    <option>WhatsApp</option>
+                    <option>Referral from colleague</option>
+                    <option>APEDA / Government directory</option>
+                    <option>Trade portal (IndiaMART, TradeIndia)</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Submit -->
+            <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+              <button type="submit" id="rfqSubmitBtn"
+                class="bg-navy text-white font-semibold px-10 py-3.5 rounded-lg text-sm hover:opacity-90 transition flex items-center gap-2">
+                <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+                Submit Enquiry
+              </button>
+              <p class="text-xs text-gray-400">We respond within 24 business hours. Your data is never sold or shared.</p>
+            </div>
+
+          </form>
+
+          <!-- Success message (shown via JS after FormSubmit redirect or on ?success=1) -->
+          <div id="formSuccess" class="flex-col items-center text-center py-10">
+            <div class="w-16 h-16 rounded-full bg-green-100 flex items-center justify-center mx-auto mb-5">
+              <svg width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="#16a34a" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+            </div>
+            <h3 class="font-display text-2xl font-bold text-navy mb-2">Enquiry Submitted!</h3>
+            <p class="text-gray-500 text-sm max-w-sm mx-auto mb-6">Thank you. Our export team will review your requirements and respond to <strong id="successEmail"></strong> within 24 business hours.</p>
+            <a href="index.html" class="bg-gold text-navy font-semibold px-6 py-2.5 rounded text-sm hover:opacity-90 transition">Back to Home</a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ─── SIDEBAR (1/3 width) ─── -->
+      <div class="space-y-6 fade-in">
+
+        <!-- Direct contact -->
+        <div class="bg-white rounded-2xl shadow-sm p-7">
+          <h3 class="font-display text-xl font-bold text-navy mb-5">Prefer to Talk Directly?</h3>
+          <div class="space-y-4">
+            <div class="contact-card">
+              <div class="contact-icon">
+                <svg width="18" height="18" fill="#25D366" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              </div>
+              <div>
+                <div class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-0.5">WhatsApp</div>
+                <a href="https://wa.me/919573212344" target="_blank" rel="noopener noreferrer" class="text-navy font-semibold text-sm hover:text-gold transition">+91 95732 12344</a>
+                <a href="https://www.linkedin.com/company/prodg-global" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-white/55 text-xs hover:text-gold transition-colors"><svg width="14" height="14" viewBox="0 0 24 24" fill="#0A66C2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn</a>
+                <p class="text-xs text-gray-400 mt-0.5">Mon–Sat, 9 AM–7 PM IST</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-icon">
+                <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="#C9A84C" stroke-width="2"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              </div>
+              <div>
+                <div class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-0.5">Email</div>
+                <a href="mailto:hey@prodgglobal.com" class="text-navy font-semibold text-sm hover:text-gold transition">hey@prodgglobal.com</a>
+                <p class="text-xs text-gray-400 mt-0.5">Response within 24 hours</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-icon">
+                <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="#C9A84C" stroke-width="2"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <div>
+                <div class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-0.5">Office</div>
+                <p class="text-navy font-medium text-sm">Flat No. 40-5-3-1B (F-1), Municipal Employees Colony Road, Landmark Pride, Moghalrajpuram, Vijayawada</p>
+                <p class="text-xs text-gray-400 mt-0.5">NTR, Andhra Pradesh — 520010, India</p>
+              </div>
+            </div>
+          </div>
+          <a href="https://wa.me/919573212344?text=Hello%2C%20I%20have%20an%20export%20enquiry." target="_blank" rel="noopener noreferrer"
+            class="mt-5 w-full flex items-center justify-center gap-2 bg-green-600 text-white font-semibold py-3 rounded-lg text-sm hover:opacity-90 transition">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Message Us on WhatsApp
+          </a>
+        </div>
+
+        <!-- What happens next -->
+        <div class="bg-white rounded-2xl shadow-sm p-7">
+          <h3 class="font-display text-xl font-bold text-navy mb-5">What Happens Next?</h3>
+          <div class="space-y-5">
+            <div class="process-step">
+              <div class="step-num">1</div>
+              <div>
+                <div class="text-sm font-semibold text-navy">Review (within 24h)</div>
+                <p class="text-xs text-gray-500 mt-0.5">Our export specialist reviews your requirements and checks current stock and pricing.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <div class="step-num">2</div>
+              <div>
+                <div class="text-sm font-semibold text-navy">Custom Proposal</div>
+                <p class="text-xs text-gray-500 mt-0.5">You receive a tailored quote with product specs, pricing tiers, packaging options, and lead times.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <div class="step-num">3</div>
+              <div>
+                <div class="text-sm font-semibold text-navy">Sample Dispatch</div>
+                <p class="text-xs text-gray-500 mt-0.5">On approval, we arrange complimentary product samples with full lab analysis (COA) for your QC team.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <div class="step-num">4</div>
+              <div>
+                <div class="text-sm font-semibold text-navy">Commercial Order</div>
+                <p class="text-xs text-gray-500 mt-0.5">Once samples are approved, we move to PI, LC/TT payment, full documentation, and shipment.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certifications -->
+        <div class="bg-navy rounded-2xl p-7">
+          <h3 class="font-display text-xl font-bold text-white mb-4">Our Certifications</h3>
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded bg-gold/20 flex items-center justify-center">
+                  <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="#C9A84C" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+                </div>
+                <div>
+                  <div class="text-white text-sm font-semibold">APEDA</div>
+                  <div class="text-white/40 text-xs">Agri Export Authority</div>
+                </div>
+              </div>
+              <a href="APEDA Certificate-PRODG Botanicals.pdf" target="_blank" rel="noopener noreferrer" class="text-gold text-xs hover:underline">View PDF</a>
+            </div>
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded bg-gold/20 flex items-center justify-center">
+                  <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="#C9A84C" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+                </div>
+                <div>
+                  <div class="text-white text-sm font-semibold">FSSAI</div>
+                  <div class="text-white/40 text-xs">Food Safety Authority</div>
+                </div>
+              </div>
+              <a href="Central FSSAI.pdf" target="_blank" rel="noopener noreferrer" class="text-gold text-xs hover:underline">View PDF</a>
+            </div>
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded bg-gold/20 flex items-center justify-center">
+                  <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="#C9A84C" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+                </div>
+                <div>
+                  <div class="text-white text-sm font-semibold">IEC</div>
+                  <div class="text-white/40 text-xs">Import Export Code</div>
+                </div>
+              </div>
+              <a href="IEC Prodg.pdf" target="_blank" rel="noopener noreferrer" class="text-gold text-xs hover:underline">View PDF</a>
+            </div>
+            <div class="flex items-center gap-4 p-3 rounded-lg" style="background:rgba(255,255,255,0.07)">
+              <div style="width:40px;height:40px;border-radius:8px;background:rgba(201,168,76,0.15);flex-shrink:0;display:flex;align-items:center;justify-content:center;">
+                <span style="font-family:'Bebas Neue',cursive;color:#C9A84C;font-size:11px;letter-spacing:0.05em;text-align:center;line-height:1.1">DPIIT</span>
+              </div>
+              <div class="flex-1">
+                <div class="text-white text-sm font-semibold">DPIIT</div>
+                <div class="text-white/50 text-xs">Startup India Recognition</div>
+              </div>
+              <a href="DPIIT PRODG GLOBAL.pdf" target="_blank" rel="noopener noreferrer" class="text-gold text-xs hover:underline">View PDF</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!--  FAQ SECTION                                                       -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<section class="py-16 bg-navy">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-10 fade-in">
+      <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mb-3">Frequently Asked Questions</h2>
+      <p class="text-white/50 text-sm">Answers to common questions from first-time importers and established buyers.</p>
+    </div>
+    <div class="space-y-3 fade-in" id="contactFaq">
+
+      <div class="accordion-item" style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);border-radius:10px">
+        <button class="accordion-trigger w-full flex items-center justify-between px-6 py-4 text-left" aria-expanded="false">
+          <span class="text-white font-medium text-sm">What is the minimum order quantity (MOQ)?</span>
+          <svg class="acc-icon w-5 h-5 text-gold flex-shrink-0 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div class="accordion-content px-6 pb-5">
+          <p class="text-white/60 text-sm leading-relaxed">MOQ varies by product. For bulk commodities (rice, spices, frozen produce) the minimum is typically 1 MT or 1 FCL. For value-added and branded products, MOQ starts from 500 units or 100 kg. Sample orders are available in smaller quantities. We'll confirm exact MOQ in our quote.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);border-radius:10px">
+        <button class="accordion-trigger w-full flex items-center justify-between px-6 py-4 text-left" aria-expanded="false">
+          <span class="text-white font-medium text-sm">Do you offer product samples before a commercial order?</span>
+          <svg class="acc-icon w-5 h-5 text-gold flex-shrink-0 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div class="accordion-content px-6 pb-5">
+          <p class="text-white/60 text-sm leading-relaxed">Yes. We provide complimentary product samples (buyer pays courier) for qualified enquiries. Samples come with a full Certificate of Analysis (COA), Nutritional Facts sheet, and all relevant certifications. Typical sample dispatch is within 5–7 business days.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);border-radius:10px">
+        <button class="accordion-trigger w-full flex items-center justify-between px-6 py-4 text-left" aria-expanded="false">
+          <span class="text-white font-medium text-sm">What payment terms do you accept?</span>
+          <svg class="acc-icon w-5 h-5 text-gold flex-shrink-0 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div class="accordion-content px-6 pb-5">
+          <p class="text-white/60 text-sm leading-relaxed">We accept T/T (Telegraphic Transfer), Letter of Credit (L/C at sight), and for established buyers, open account on 30–60 day terms. For first orders, 30% advance + 70% before shipment is standard. We'll discuss what works best for your situation.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);border-radius:10px">
+        <button class="accordion-trigger w-full flex items-center justify-between px-6 py-4 text-left" aria-expanded="false">
+          <span class="text-white font-medium text-sm">Can you handle private label / OEM production?</span>
+          <svg class="acc-icon w-5 h-5 text-gold flex-shrink-0 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div class="accordion-content px-6 pb-5">
+          <p class="text-white/60 text-sm leading-relaxed">Absolutely. Private label is one of our core strengths. We can produce under your brand name with your artwork across most of our product range. Minimum quantities for private label start from 500 units. Lead time for first production run is 4–6 weeks after artwork approval.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);border-radius:10px">
+        <button class="accordion-trigger w-full flex items-center justify-between px-6 py-4 text-left" aria-expanded="false">
+          <span class="text-white font-medium text-sm">What documentation do you provide with each shipment?</span>
+          <svg class="acc-icon w-5 h-5 text-gold flex-shrink-0 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div class="accordion-content px-6 pb-5">
+          <p class="text-white/60 text-sm leading-relaxed">Standard shipment documentation includes: Commercial Invoice, Packing List, Bill of Lading / Airway Bill, Certificate of Origin, Phytosanitary Certificate (for agri products), APEDA/FSSAI certificates, and Certificate of Analysis. Additional documents (Halal, Organic, EUR.1, GSP) available on request.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item" style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);border-radius:10px">
+        <button class="accordion-trigger w-full flex items-center justify-between px-6 py-4 text-left" aria-expanded="false">
+          <span class="text-white font-medium text-sm">What is the typical lead time from order to shipment?</span>
+          <svg class="acc-icon w-5 h-5 text-gold flex-shrink-0 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div class="accordion-content px-6 pb-5">
+          <p class="text-white/60 text-sm leading-relaxed">Lead times depend on product category. Dry commodities (spices, rice, honey) typically ship within 10–15 days of order confirmation and payment. Frozen produce requires 14–21 days for packing and cold-chain setup. Custom/private label orders take 4–6 weeks. We'll specify exact lead times in your quotation.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!--  GOLD CTA                                                          -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<section class="py-14 bg-gold">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+    <h2 class="font-display text-3xl sm:text-4xl font-bold text-navy mb-4">Not Ready for a Quote Yet?</h2>
+    <p class="text-navy/70 mb-8 max-w-xl mx-auto">Explore our full product range, capabilities, and markets — or simply message us on WhatsApp to start a conversation with no pressure.</p>
+    <div class="flex flex-wrap justify-center gap-4">
+      <a href="products.html" class="bg-navy text-white font-semibold px-8 py-3 rounded text-sm hover:opacity-90 transition">Browse All Products</a>
+      <a href="https://wa.me/919573212344" target="_blank" rel="noopener noreferrer" class="bg-white text-navy font-semibold px-8 py-3 rounded text-sm hover:opacity-90 transition flex items-center gap-2">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Chat on WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!--  FOOTER                                                            -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<footer style="background:#071528">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-14">
+    <!-- Newsletter bar -->
+    <div class="rounded-2xl mb-10 px-6 sm:px-10 py-8 flex flex-col sm:flex-row items-center justify-between gap-6" style="background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.25)">
+      <div>
+        <div class="text-gold text-xs uppercase tracking-widest font-semibold mb-1">Stay Informed</div>
+        <div class="text-white font-display text-xl font-semibold">Export insights, trade alerts &amp; market intelligence</div>
+        <div class="text-white/65 text-xs mt-1">No spam. Unsubscribe anytime.</div>
+      </div>
+      <form action="https://formsubmit.co/hey@prodgglobal.com" method="POST" class="flex gap-2 w-full sm:w-auto" onsubmit="this.querySelector('button').textContent='Subscribed ✓';this.querySelector('button').disabled=true;">
+        <input type="hidden" name="_subject" value="Newsletter Signup &mdash; PRODG Global" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="email" name="email" placeholder="your@email.com" required class="form-input text-sm rounded px-4 py-2.5 flex-1 min-w-0 sm:w-56" style="background:rgba(255,255,255,0.08);border-color:rgba(201,168,76,0.3);color:#fff" />
+        <button type="submit" class="btn-gold px-5 py-2.5 rounded text-sm font-semibold whitespace-nowrap flex-shrink-0">Subscribe</button>
+      </form>
+    </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+      <div>
+                <div class="flex items-center gap-2 mb-4">
+          <img id="footerLogo" src="logo.png" alt="PRODG Global" class="h-9 w-auto object-contain" />
+        </div>
+        <p class="text-white/50 text-sm leading-relaxed">APEDA · FSSAI · IEC certified B2B export company from Andhra Pradesh, India.</p>
+        <p class="text-white/65 text-xs leading-relaxed mt-1">Flat No. 40-5-3-1B (F-1), Municipal Employees Colony Road, Landmark Pride, Moghalrajpuram, Vijayawada, NTR, Andhra Pradesh 520010</p>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold text-sm mb-4 tracking-wider">Products</h4>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="products.html#ch01" class="text-white/50 hover:text-gold transition-colors">Fresh &amp; Frozen Produce</a></li>
+          <li><a href="products.html#ch02" class="text-white/50 hover:text-gold transition-colors">Teas &amp; Beverages</a></li>
+          <li><a href="products.html#ch03" class="text-white/50 hover:text-gold transition-colors">Rice &amp; Grains</a></li>
+          <li><a href="products.html#ch05" class="text-white/50 hover:text-gold transition-colors">Spices &amp; Condiments</a></li>
+          <li><a href="products.html" class="text-white/50 hover:text-gold transition-colors">All Products →</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold text-sm mb-4 tracking-wider">Company</h4>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="about.html" class="text-white/50 hover:text-gold transition-colors">About Us</a></li>
+          <li><a href="capabilities.html" class="text-white/50 hover:text-gold transition-colors">Capabilities</a></li>
+          <li><a href="markets.html" class="text-white/50 hover:text-gold transition-colors">Export Markets</a></li>
+          <li><a href="brands.html" class="text-white/50 hover:text-gold transition-colors">Our Brands</a></li>
+          <li><a href="blog.html" class="text-white/50 hover:text-gold transition-colors">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold text-sm mb-4 tracking-wider">Certifications</h4>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="APEDA Certificate-PRODG Botanicals.pdf" target="_blank" rel="noopener noreferrer" class="text-white/50 hover:text-gold transition-colors flex items-center gap-2"><svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="#C9A84C" stroke-width="2"><path d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg> APEDA Certificate</a></li>
+          <li><a href="Central FSSAI.pdf" target="_blank" rel="noopener noreferrer" class="text-white/50 hover:text-gold transition-colors flex items-center gap-2"><svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="#C9A84C" stroke-width="2"><path d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg> FSSAI Certificate</a></li>
+          <li><a href="IEC Prodg.pdf" target="_blank" rel="noopener noreferrer" class="text-white/50 hover:text-gold transition-colors flex items-center gap-2"><svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="#C9A84C" stroke-width="2"><path d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg> IEC Certificate</a></li>
+          <li><a href="DPIIT PRODG GLOBAL.pdf" target="_blank" rel="noopener noreferrer" class="text-white/65 text-xs hover:text-gold transition-colors flex items-center gap-2"><svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="#C9A84C" stroke-width="2"><path d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg> DPIIT Certificate</a></li>
+          <li class="pt-2"><a href="contact.html" class="text-gold text-sm font-semibold">Request Quote →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <p class="text-white/50 text-xs">© 2025 PRODG Global | PRODG BOTANICALS PRIVATE LIMITED. All rights reserved.</p>
+      <div class="flex gap-5 text-xs text-white/50">
+        <a href="index.html" class="hover:text-gold">Home</a>
+        <a href="products.html" class="hover:text-gold">Products</a>
+        <a href="about.html" class="hover:text-gold">About</a>
+        <a href="contact.html" class="hover:text-gold">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- NEWSLETTER POPUP -->
+<div id="newsletterPopup" role="dialog" aria-modal="true" aria-label="Newsletter signup">
+  <div class="newsletter-box">
+    <button class="newsletter-close" aria-label="Close">&times;</button>
+    <div style="background:linear-gradient(135deg,#071528,#0B1F3A);padding:28px 28px 20px">
+      <div class="text-gold text-xs uppercase tracking-widest font-semibold mb-2">Export Intelligence</div>
+      <div class="font-display text-2xl font-bold text-white leading-tight">Stay ahead of<br/><em class="text-gold">global trade trends</em></div>
+      <p class="text-white/55 text-xs mt-2 leading-relaxed">Market intelligence, sourcing guides &amp; trade alerts — delivered to your inbox.</p>
+    </div>
+    <div class="px-8 py-6">
+      <form action="https://formsubmit.co/hey@prodgglobal.com" method="POST" onsubmit="this.querySelector('button').textContent='Subscribed ✓';this.querySelector('button').disabled=true;">
+        <input type="hidden" name="_subject" value="Newsletter Signup — PRODG Global" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="text" name="name" placeholder="Your name" class="form-input mb-3 text-sm" />
+        <input type="email" name="email" placeholder="Business email address" required class="form-input mb-4 text-sm" />
+        <button type="submit" class="btn-gold w-full py-3 rounded text-sm font-semibold">Get Export Insights →</button>
+      </form>
+      <p class="text-center text-xs mt-3" style="color:rgba(11,31,58,0.4)">No spam. Unsubscribe anytime. <button data-nl-close class="underline cursor-pointer" style="background:none;border:none;color:inherit;font-size:inherit">Dismiss</button></p>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

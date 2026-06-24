@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Brands | ChitChatChai & KISSS Beverages | PRODG Global</title>
+  <meta name="description" content="Discover ChitChatChai — India's premium wellness tea brand with 14 curated blends — and KISSS, a bold range of carbonated botanical drinks. Available for global distribution and private label." />
+  <meta name="keywords" content="ChitChatChai India export, KISSS beverage brand, wellness tea brand India, Indian tea brand distributor, herbal tea brand export, carbonated botanical drinks India, private label tea India" />
+  <link rel="canonical" href="https://prodgglobal.com/brands.html" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: { colors: { navy: { DEFAULT: '#0B1F3A', dark: '#071528' }, gold: { DEFAULT: '#C9A84C' }, cream: '#FAF7F2' }, fontFamily: { display: ['Cormorant Garamond','serif'], sans: ['DM Sans','sans-serif'], head: ['Bebas Neue','cursive'] } } }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* Brand hero */
+    .brand-hero-chitchat { background: linear-gradient(135deg, #1a3a2a 0%, #0f2819 50%, #0B1F3A 100%); }
+    .brand-hero-kisss     { background: linear-gradient(135deg, #1a0b2e 0%, #2d1045 50%, #0B1F3A 100%); }
+
+    /* Collection header */
+    .collection-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(201,168,76,0.12); border: 1px solid rgba(201,168,76,0.35);
+      color: #C9A84C; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;
+      padding: 5px 14px; border-radius: 20px; font-weight: 600;
+    }
+
+    /* Tea product card */
+    .tea-card {
+      background: #fff; border-radius: 12px; overflow: hidden;
+      box-shadow: 0 2px 12px rgba(11,31,58,0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex; flex-direction: column;
+    }
+    .tea-card:hover { transform: translateY(-4px); box-shadow: 0 8px 28px rgba(11,31,58,0.14); }
+    .tea-card-img { width: 100%; height: 200px; object-fit: cover; }
+    .tea-card-body { padding: 18px 20px 22px; flex: 1; display: flex; flex-direction: column; }
+    .tea-card-tag { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 600; color: #C9A84C; margin-bottom: 6px; }
+    .tea-card-name { font-family: 'Cormorant Garamond', serif; font-size: 1.25rem; font-weight: 700; color: #0B1F3A; line-height: 1.25; margin-bottom: 8px; }
+    .tea-card-sub  { font-size: 0.8rem; color: #888; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 500; margin-bottom: 10px; }
+    .tea-card-desc { font-size: 0.88rem; color: #4a5568; line-height: 1.6; flex: 1; }
+    .tea-card-footer { margin-top: 16px; padding-top: 14px; border-top: 1px solid #f0ede8; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .tea-card-format { font-size: 0.75rem; color: #6b7280; }
+    .tea-cta { font-size: 0.78rem; font-weight: 600; color: #C9A84C; text-decoration: none; border: 1px solid #C9A84C; padding: 5px 12px; border-radius: 4px; white-space: nowrap; transition: all 0.2s; }
+    .tea-cta:hover { background: #C9A84C; color: #0B1F3A; }
+
+    /* KISSS card — bolder, branded */
+    .kisss-card {
+      background: linear-gradient(145deg, #1a0b2e, #2a1050);
+      border: 1px solid rgba(201,168,76,0.25); border-radius: 14px; overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex; flex-direction: column;
+    }
+    .kisss-card:hover { transform: translateY(-5px); box-shadow: 0 12px 36px rgba(0,0,0,0.45); }
+    .kisss-card-img { width: 100%; height: 220px; object-fit: cover; opacity: 0.9; }
+    .kisss-card-body { padding: 20px 22px 24px; flex: 1; display: flex; flex-direction: column; }
+    .kisss-card-tag  { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 600; color: #C9A84C; margin-bottom: 6px; }
+    .kisss-card-name { font-family: 'Bebas Neue', cursive; font-size: 1.6rem; color: #fff; letter-spacing: 0.08em; line-height: 1.1; margin-bottom: 8px; }
+    .kisss-card-desc { font-size: 0.87rem; color: rgba(255,255,255,0.7); line-height: 1.65; flex: 1; }
+    .kisss-card-footer { margin-top: 18px; padding-top: 14px; border-top: 1px solid rgba(201,168,76,0.2); display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .kisss-badge { font-size: 0.7rem; color: rgba(255,255,255,0.5); letter-spacing: 0.1em; text-transform: uppercase; }
+    .kisss-cta { font-size: 0.78rem; font-weight: 600; color: #0B1F3A; background: #C9A84C; padding: 6px 14px; border-radius: 4px; text-decoration: none; white-space: nowrap; transition: opacity 0.2s; }
+    .kisss-cta:hover { opacity: 0.88; }
+
+    /* Section divider */
+    .brand-divider { display: flex; align-items: center; gap: 16px; margin: 0 0 36px; }
+    .brand-divider .line { flex: 1; height: 1px; background: rgba(201,168,76,0.3); }
+    .brand-divider .label { font-size: 11px; color: #C9A84C; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 600; white-space: nowrap; }
+
+    /* Distributor box */
+    .distributor-box { background: rgba(201,168,76,0.07); border: 1px solid rgba(201,168,76,0.25); border-radius: 10px; padding: 28px 32px; }
+  </style>
+</head>
+<body>
+
+<!-- PAGE LOADER -->
+<div id="pageLoader" aria-hidden="true">
+  <img src="logo.png" alt="" class="loader-logo h-16 w-auto object-contain mb-2" onerror="this.style.display='none'" />
+  <div class="text-gold font-head tracking-widest text-sm mt-2" style="font-family:'Bebas Neue',cursive;letter-spacing:0.25em">PRODG GLOBAL</div>
+  <div class="loader-bar-track"><div class="loader-bar-fill"></div></div>
+</div>
+
+<!-- CUSTOM CURSOR (desktop only) -->
+<div class="cursor-ring" aria-hidden="true"></div>
+<div class="cursor-dot"  aria-hidden="true"></div>
+
+<!-- WhatsApp Float -->
+<a href="https://wa.me/919573212344?text=Hello%2C%20I%20am%20interested%20in%20distributing%20your%20brands." target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- NAVBAR -->
+<nav id="navbar" class="nav-solid fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-3">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between gap-4">
+    <a href="index.html" class="flex-shrink-0 flex items-center gap-2">
+  <img src="logo.png" alt="PRODG Global" class="h-10 w-auto object-contain" />
+</a>
+    <div class="hidden lg:flex items-center gap-5 xl:gap-7">
+      <a href="index.html"        class="text-white/80 hover:text-gold text-sm font-medium transition-colors">Home</a>
+      <a href="products.html"     class="text-white/80 hover:text-gold text-sm font-medium transition-colors">Products</a>
+      <a href="capabilities.html" class="text-white/80 hover:text-gold text-sm font-medium transition-colors">Capabilities</a>
+      <a href="markets.html"      class="text-white/80 hover:text-gold text-sm font-medium transition-colors">Markets</a>
+      <a href="brands.html"       class="text-gold text-sm font-medium">Our Brands</a>
+      <a href="about.html"        class="text-white/80 hover:text-gold text-sm font-medium transition-colors">About</a>
+      <a href="blog.html"         class="text-white/80 hover:text-gold text-sm font-medium transition-colors">Blog</a>
+    </div>
+    <div class="flex items-center gap-2 sm:gap-3">
+      <a href="contact.html" class="bg-navy text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded hover:opacity-90 whitespace-nowrap">Request Quote</a>
+      <button id="mobileMenuBtn" class="lg:hidden text-white p-1.5 rounded" aria-label="Toggle menu" aria-expanded="false">
+        <svg class="icon-open" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg class="icon-close hidden" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="hidden lg:hidden border-t border-white/10 mt-2" style="background:#071528">
+    <div class="max-w-7xl mx-auto px-6 py-5 grid grid-cols-2 gap-y-4 gap-x-6">
+      <a href="index.html"        class="text-white/80 text-sm font-medium hover:text-gold">Home</a>
+      <a href="products.html"     class="text-white/80 text-sm font-medium hover:text-gold">Products</a>
+      <a href="capabilities.html" class="text-white/80 text-sm font-medium hover:text-gold">Capabilities</a>
+      <a href="markets.html"      class="text-white/80 text-sm font-medium hover:text-gold">Markets</a>
+      <a href="brands.html"       class="text-gold text-sm font-medium">Our Brands</a>
+      <a href="about.html"        class="text-white/80 text-sm font-medium hover:text-gold">About</a>
+      <a href="blog.html"         class="text-white/80 text-sm font-medium hover:text-gold">Blog</a>
+      <a href="contact.html"      class="text-gold text-sm font-semibold">Request Quote →</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!--  PAGE HERO                                                         -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<section class="page-hero" style="position:relative;overflow:hidden;background:linear-gradient(135deg,#0E2A4D 0%,#2F5F9A 60%,#1F4D38 100%)">
+  <img src="Assorted (1).gif" alt="" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.22;z-index:0" loading="eager" decoding="async" />
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+    <div class="collection-badge mb-5">Consumer Brands</div>
+    <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-5">
+      Brands Born from<br/><span class="text-gold">Passion & Purpose</span>
+    </h1>
+    <p class="text-white/70 text-lg sm:text-xl max-w-3xl mx-auto leading-relaxed">
+      PRODG Global incubates consumer brands that tell India's story through taste. ChitChatChai celebrates the ritual of tea as wellness. KISSS transforms botanical tradition into bold carbonated refreshment.
+    </p>
+    <div class="flex flex-wrap justify-center gap-4 mt-8">
+      <a href="#chitchat" class="inline-flex items-center gap-2 bg-gold text-navy font-semibold px-6 py-3 rounded text-sm hover:opacity-90 transition">
+        <span></span> ChitChatChai
+      </a>
+      <a href="#kisss" class="inline-flex items-center gap-2 border border-gold text-gold font-semibold px-6 py-3 rounded text-sm hover:bg-gold/10 transition">
+        <span></span> KISSS Beverages
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!--  CHITCHAT CHAI BRAND SECTION                                       -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<section id="chitchat" class="scroll-mt-20 pt-20 pb-8 bg-cream bg-img-section light-section" style="position:relative">
+  <img class="section-bg-img" src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=1600&q=70" alt="" aria-hidden="true" style="opacity:0.32;mix-blend-mode:multiply" loading="lazy" decoding="async" />
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+
+    <!-- Brand Identity Banner -->
+    <div class="brand-hero-chitchat rounded-2xl overflow-hidden mb-16 fade-in">
+      <div class="grid lg:grid-cols-2 gap-0">
+        <div class="p-10 lg:p-14 flex flex-col justify-center">
+          <div class="collection-badge mb-6">Est. 2015 · Hyderabad, India</div>
+          <img src="CCC Logo.png" alt="Chit Chat Chai" style="height:54px;width:auto;object-fit:contain;margin-bottom:12px;display:block" onerror="this.style.display='none'" />
+          <h2 class="font-display text-4xl sm:text-5xl font-bold text-white mb-4 leading-tight">
+            ChitChatChai
+          </h2>
+          <p class="text-gold text-lg font-medium italic mb-6">"A blend for every mood, a cup for every conversation."</p>
+          <p class="text-white/75 leading-relaxed mb-8 text-sm sm:text-base">
+            Founded by Vidya Valluru — a certified Tea Sommelier — ChitChatChai is India's first wellness-forward tea brand built around emotional occasions. Each of the 14 blends is formulated with Ayurvedic wisdom and globally sourced botanicals to serve a specific mood, moment, or health intention.
+          </p>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-5 mb-8">
+            <div class="text-center">
+              <div class="text-3xl font-head text-gold">14</div>
+              <div class="text-white/60 text-xs mt-1 tracking-wider uppercase">Blends</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-head text-gold">7</div>
+              <div class="text-white/60 text-xs mt-1 tracking-wider uppercase">Collections</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-head text-gold">30+</div>
+              <div class="text-white/60 text-xs mt-1 tracking-wider uppercase">Botanicals</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-head text-gold">100%</div>
+              <div class="text-white/60 text-xs mt-1 tracking-wider uppercase">Natural</div>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <a href="contact.html?brand=chitchat" style="background:#2E7D32;color:white;" class="font-semibold px-6 py-2.5 rounded text-sm hover:opacity-90 transition">Become a Distributor</a>
+            <a href="https://wa.me/919573212344?text=I%27m%20interested%20in%20distributing%20ChitChat%20Chai." target="_blank" rel="noopener noreferrer" class="border border-white/30 text-white font-medium px-6 py-2.5 rounded text-sm hover:bg-white/10 transition">WhatsApp Us</a>
+            <a href="https://www.chitchatchai.in/" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;border:1.5px solid rgba(255,255,255,0.5);color:white;font-weight:600;padding:10px 20px;border-radius:6px;font-size:0.875rem;text-decoration:none;transition:all 0.2s" onmouseover="this.style.background='rgba(255,255,255,0.12)'" onmouseout="this.style.background='transparent'">
+              Visit chitchatchai.in
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="relative min-h-64 lg:min-h-0">
+          <img src="DSC07438_Hibiscus Rose Mango.jpg" alt="ChitChatChai premium tea blends" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+          <div class="absolute inset-0" style="background:linear-gradient(to right, #1a3a2a 0%, transparent 40%)"></div>
+          <div class="absolute top-6 right-6 bg-gold/90 text-navy text-xs font-bold px-3 py-1.5 rounded-full tracking-wider">FSSAI Certified</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Vidya sommelier note -->
+    <div class="max-w-3xl mx-auto text-center mb-14 fade-in">
+      <div class="w-16 h-16 rounded-full overflow-hidden mx-auto mb-4 border-2 border-gold">
+        <img src="vidya-valluru-founder.webp" alt="Vidya Valluru, Tea Sommelier" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+      </div>
+      <blockquote class="font-display text-xl sm:text-2xl italic text-navy leading-relaxed mb-3">
+        "Tea is the world's most consumed beverage after water — yet most people never experience its full spectrum. ChitChatChai exists to change that."
+      </blockquote>
+      <p class="text-red text-sm font-semibold tracking-wider uppercase">Vidya Valluru · Tea Sommelier & Co-Founder</p>
+    </div>
+
+    <!-- ─── CHEER COLLECTION ─── -->
+    <div class="mb-14 fade-in" id="cheer">
+      <div class="brand-divider">
+        <div class="line"></div>
+        <div class="label">☀️ Cheer Collection — Uplift &amp; Energise</div>
+        <div class="line"></div>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- CHEER 1 -->
+        <div class="tea-card">
+          <img src="Naturalglow_Final.png" alt="ChitChatChai CHEER 1 — Classic Masala Tea" class="tea-card-img" loading="lazy" decoding="async" />
+          <div class="tea-card-body">
+            <div class="tea-card-tag">INDULGENCE SERIES</div>
+            <div class="tea-card-name">CHEER 1</div>
+            <div class="tea-card-sub">NATURAL GLOW TEA</div>
+            <p class="tea-card-desc">Feel beautiful inside out. Superfine darjeeling green tea, crimson red hibiscus, marigold, strawberry pieces,  turmeric and fennel seeds come together to give you a special glow. Feel the difference with revitalized hydrated skin and healthy hair replete with lustre.</p>
+            <div class="tea-card-footer">
+              <span class="tea-card-format">Pyramid bags · Loose leaf</span>
+              <a href="contact.html?product=cheer-1" class="tea-cta">Enquire</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CHEER 2 -->
+        <div class="tea-card">
+          <img src="moroccan_Final.png" alt="ChitChatChai CHEER 2 — Ginger Lemon Boost" class="tea-card-img" loading="lazy" decoding="async" />
+          <div class="tea-card-body">
+            <div class="tea-card-tag">INDULGENCE SERIES</div>
+            <div class="tea-card-name">CHEER 2</div>
+            <div class="tea-card-sub">MOROCCAN MINT TEA</div>
+            <p class="tea-card-desc">Here’s to a truly fresh start! Morocco’s most famous mint tea with superfine darjeeling green tea, mint and lemon peel make for a delectable sweet cup of tea. Refreshing, versatile and robust, this blend makes the perfect welcome drink for guests.</p>
+            <div class="tea-card-footer">
+              <span class="tea-card-format">Pyramid bags · Sachets</span>
+              <a href="contact.html?product=cheer-2" class="tea-cta">Enquire</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CHEER 3 -->
+        <div class="tea-card">
+          <img src="Jasmin green tea _Final.png" alt="ChitChatChai CHEER 3 — Mint Green Revival" class="tea-card-img" loading="lazy" decoding="async" />
+          <div class="tea-card-body">
+            <div class="tea-card-tag">INDULGENCE SERIES</div>
+            <div class="tea-card-name">CHEER 3</div>
+            <div class="tea-card-sub">JASMINE GREEN TEA</div>
+            <p class="tea-card-desc">Wake up and smell the tea! Its fragrant jasmine petals blended seamlessly with superfine Darjeeling green tea creates an aromatic bouquet that satiates your senses. Get ready to elevate your soul and immerse yourself in delight.</p>
+            <div class="tea-card-footer">
+              <span class="tea-card-format">Pyramid bags · Cold-brew ready</span>
+              <a href="contact.html?product=cheer-3" class="tea-cta">Enquire</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ─── UNWIND COLLECTION ─── -->
+    <div class="mb-14 fade-in" id="unwind">
+      <div class="brand-divider">
+        <div class="line"></div>
+        <div class="label">🌙 Unwind Collection — Calm &amp; De-stress</div>
+        <div class="line"></div>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-6 max-w-3xl mx-auto lg:max-w-none lg:grid-cols-2">
+
+        <!-- UNWIND 1 -->
+        <div class="tea-card">
+          <img src="Menstrual_Final.png" alt="ChitChatChai UNWIND 1 — Chamomile Lavender Calm" class="tea-card-img" loading="lazy" decoding="async" />
+          <div class="tea-card-body">
+            <div class="tea-card-tag">INDULGENCE SERIES</div>
+            <div class="tea-card-name">UNWIND 1</div>
+            <div class="tea-card-sub">ME-TIME TEA</div>
+            <p class="tea-card-desc">Here's your warm cup of relief. Sit back and relax with this blend of Super Fine Darjeeling green tea, plum,  chamomile,  ginger, lemon grass, fennel seeds  and cocoa nibs. Its antispasmodic properties lower water retention, alleviate bloating and cramps so that you can enjoy some me time.</p>
+            <div class="tea-card-footer">
+              <span class="tea-card-format">Pyramid bags · Loose herb</span>
+              <a href="contact.html?product=unwind-1" class="tea-cta">Enquire</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- UNWIND 2 -->
+        <div class="tea-card">
+          <img src="hibiscus_Final.png" alt="ChitChatChai UNWIND 2 — Rose Hibiscus Evening" class="tea-card-img" loading="lazy" decoding="async" />
+          <div class="tea-card-body">
+            <div class="tea-card-tag">INDULGENCE SERIES</div>
+            <div class="tea-card-name">UNWIND 2</div>
+            <div class="tea-card-sub">HIBISCUS ROSE MANGO TEA</div>
+            <p class="tea-card-desc">Let calmness surround you. Nilgiri Orthodox black tea works in harmony with dried hibiscus, rose petals  and mango to bring out the zen in you. With an enticing aroma and a burst of mango, this blend boosts immunity and nurtures overall hair and skin health.</p>
+            <div class="tea-card-footer">
+              <span class="tea-card-format">Pyramid bags · Iced tea ready</span>
+              <a href="contact.html?product=unwind-2" class="tea-cta">Enquire</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ─── IGNITE COLLECTION ─── -->
+    <div class="mb-14 fade-in" id="ignite">
+      <div class="brand-divider">
+        <div class="line"></div>
+        <div class="label">🔥 Ignite Collection — Focus &amp; Drive</div>
+        <div class="line"></div>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-6 max-w-3xl mx-auto lg:max-w-none lg:grid-cols-2">
+
+        <!-- IGNITE 1 -->
+        <div class="tea-card">
+          <img src="apple spice_Final.png" alt="ChitChatChai IGNITE 1 — Black Pepper Warrior" class="tea-card-img" loading="lazy" decoding="async" />
+          <div class="tea-card-body">
+            <div class="tea-card-tag">INDULGENCE SERIES</div>
+            <div class="tea-card-name">IGNITE 1</div>
+            <div class="tea-card-sub">APPLE SPICE CAKE TEA</div>
+            <p class="tea-card-desc">Invigorating your senses is now a piece of cake. The flavours of Nilgiri black tea, fresh tart apples, crunchy cinnamon, ginger, orange peel  and a drizzle of sweet frosting come together in this treat. Reminiscent of a rich plum cake, this blend is crafted for indulgence.</p>
+            <div class="tea-card-footer">
+              <span class="tea-card-format">Pyramid bags · Loose leaf</span>
+              <a href="contact.html?product=ignite-1" class="tea-cta">Enquire</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- IGNITE 2 -->
+        <div class="tea-card">
+          <img src="Luscious_Final.png" alt="ChitChatChai IGNITE 2 — Matcha Ashwagandha Power" class="tea-card-img" loading="lazy" decoding="async" />
+          <div class="tea-card-body">
+            <div class="tea-card-tag">INDULGENCE SERIES</div>
+            <div class="tea-card-name">IGNITE 2</div>
+            <div class="tea-card-sub">LUSCIOUS TEA</div>
+            <p class="tea-card-desc">Say hi to the bees and birds.  Love is sure to blossom with this blend of red rose, orange peel, cardamom, apple bits and ashwagandha with nilgiri black tea that gives a full-bodied infusion. It‘s time to let the magic of cocoa and strawberry play the lead to make things happen. Enliven your mind, body and soul!</p>
+            <div class="tea-card-footer">
+              <span class="tea-card-format">Powder sachets · Tin packs</span>
+              <a href="contact.html?product=ignite-2" class="tea-cta">Enquire</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ─── DREAM COLLECTION ─── -->
+    <div class="mb-14 fade-in" id="dream">
+      <div class="brand-divider">
+        <div class="line"></div>
+        <div class="label">💫 Dream Collection — Deep Sleep Support</div>
+        <div class="line"></div>
+      </div>
+      <div class="grid sm:grid-cols-1 gap-6 max-w-md mx-auto">
+
+        <!-- DREAM 1 -->
+        <div class="tea-card">
+          <img src="chamomile mint_Final.png" alt="ChitChatChai DREAM 1 — Valerian Moonlight Blend" class="tea-card-img" loading="lazy" decoding="async" style="height:240px" />
+          <div class="tea-card-body">
+            <div class="tea-card-tag">INDULGENCE SERIES</div>
+            <div class="tea-card-name">DREAM 1</div>
+            <div class="tea-card-sub">CHAMOMILE MINT TEA</div>
+            <p class="tea-card-desc">Sip into serenity. Find comfort in this blend of superfine Darjeeling green tea, chamomile, peppermint, apple and lemongrass. With floral notes, mellow sweetness and a hint of pepper, calm your senses and prepare for a good night’s sleep.</p>
+            <div class="tea-card-footer">
+              <span class="tea-card-format">Pyramid bags · 14-night pack</span>
+              <a href="contact.html?product=dream-1" class="tea-cta">Enquire</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ─── UPLIFT COLLECTION ─── -->
+    <div class="mb-14 fade-in" id="uplift">
+      <div class="brand-divider">
+        <div class="line"></div>
+        <div class="label">🌸 Uplift Collection — Mood &amp; Emotional Wellbeing</div>
+        <div class="line"></div>
+      </div>
+      <div class="grid sm:grid-cols-1 gap-6 max-w-md mx-auto">
+
+        <!-- UPLIFT 1 -->
+        <div class="tea-card">
+          <img src="spicedhibiscus_Final.png" alt="ChitChatChai UPLIFT 1 — Saffron Mood Elixir" class="tea-card-img" loading="lazy" decoding="async" style="height:240px" />
+          <div class="tea-card-body">
+            <div class="tea-card-tag">WELLNESS SERIES</div>
+            <div class="tea-card-name">UPLIFT 1</div>
+            <div class="tea-card-sub">SPICED HIBISCUS HERBAL TEA</div>
+            <p class="tea-card-desc">A melange of crimson red hibiscus petals, cinnamon, cardamom, cloves and peppercorn. This deep red infusion with spicy-sweet undertones and a fine aroma are sure to raise your spirits.</p>
+            <div class="tea-card-footer">
+              <span class="tea-card-format">Pyramid bags · Gift tins</span>
+              <a href="contact.html?product=uplift-1" class="tea-cta">Enquire</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ─── STRENGTHEN COLLECTION ─── -->
+    <div class="mb-14 fade-in" id="strengthen">
+      <div class="brand-divider">
+        <div class="line"></div>
+        <div class="label">💪 Strengthen Collection — Immunity &amp; Vitality</div>
+        <div class="line"></div>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-6">
+
+        <!-- STRENGTHEN 1 -->
+        <div class="tea-card">
+          <img src="TurmericAmla_Final.png" alt="ChitChatChai STRENGTHEN 1 — Tulsi Turmeric Shield" class="tea-card-img" loading="lazy" decoding="async" />
+          <div class="tea-card-body">
+            <div class="tea-card-tag">WELLNESS SERIES</div>
+            <div class="tea-card-name">STRENGTHEN 1</div>
+            <div class="tea-card-sub">TURMERIC AMLA GINGER TEA</div>
+            <p class="tea-card-desc">Be a stronger, healthier you. With superfine Darjeeling green tea blended organically with 
+turmeric, amla, ginger, black pepper and rock salt. The blend boosts your overall wellness 
+and enhances your immune system, helping you get stronger and healthier every day.</p>
+            <div class="tea-card-footer">
+              <span class="tea-card-format">Pyramid bags · Loose leaf</span>
+              <a href="contact.html?product=strengthen-1" class="tea-cta">Enquire</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- STRENGTHEN 2 -->
+        <div class="tea-card">
+          <img src="Kadha _Final.png" alt="ChitChatChai STRENGTHEN 2 — Moringa Green Detox" class="tea-card-img" loading="lazy" decoding="async" />
+          <div class="tea-card-body">
+            <div class="tea-card-tag">WELLNESS SERIES</div>
+            <div class="tea-card-name">STRENGTHEN 2</div>
+            <div class="tea-card-sub">KADHA CHAI TEA</div>
+            <p class="tea-card-desc">Boost your immunity with natural ingredients, rich in antioxidants. Strengthen and heal your body with a perfect balance of tulsi, turmeric, cinnamon, black pepper, ginger, bayleaf and lemon peel that refreshes your mind, body & soul.</p>
+            <div class="tea-card-footer">
+              <span class="tea-card-format">Pyramid bags · Powder format</span>
+              <a href="contact.html?product=strengthen-2" class="tea-cta">Enquire</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ─── CLEANSE COLLECTION ─── -->
+    <div class="mb-14 fade-in" id="cleanse">
+      <div class="brand-divider">
+        <div class="line"></div>
+        <div class="label">🌿 Cleanse Collection — Digestive &amp; Detox</div>
+        <div class="line"></div>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-6">
+
+        <!-- CLEANSE 1 -->
+        <div class="tea-card">
+          <img src="Kashmiri Khawa_Final.png" alt="ChitChatChai CLEANSE 1 — Triphala Digest Ease" class="tea-card-img" loading="lazy" decoding="async" />
+          <div class="tea-card-body">
+            <div class="tea-card-tag">WELLNESS SERIES</div>
+            <div class="tea-card-name">CLEANSE 1</div>
+            <div class="tea-card-sub">KASHMIRI KAHWA</div>
+            <p class="tea-card-desc">Take in a sip of heaven on earth! From enchanting Kashmir, comes the renowned Kahwa. With flavours of the valley, it blends Darjeeling green tea, saffron, rose, cardamom and cinnamon creating an explosion of flavours and fragrances. Popular for stimulating digestion, detoxifying  and pacing up metabolism.</p>
+            <div class="tea-card-footer">
+              <span class="tea-card-format">Pyramid bags · After-meal sachet</span>
+              <a href="contact.html?product=cleanse-1" class="tea-cta">Enquire</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CLEANSE 2 -->
+        <div class="tea-card">
+          <img src="brindleberry_Final.png" alt="ChitChatChai CLEANSE 2 — Dandelion Lemon Liver Flush" class="tea-card-img" loading="lazy" decoding="async" />
+          <div class="tea-card-body">
+            <div class="tea-card-tag">WELLNESS SERIES</div>
+            <div class="tea-card-name">CLEANSE 2</div>
+            <div class="tea-card-sub">BERRY DETOX TEA</div>
+            <p class="tea-card-desc">Wake up to a new you! Here’s an immaculate blend of superfine Darjeeling green tea with Garcinia Cambogia, ginger and cumin seeds. It helps your body flush out toxins, enhance immune function, reduce appetite and increase fat burning.</p>
+            <div class="tea-card-footer">
+              <span class="tea-card-format">Pyramid bags · 7-day cleanse kit</span>
+              <a href="contact.html?product=cleanse-2" class="tea-cta">Enquire</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ─── FOCUS COLLECTION ─── -->
+    <div class="mb-16 fade-in" id="focus">
+      <div class="brand-divider">
+        <div class="line"></div>
+        <div class="label">🧠 Focus Collection — Cognitive Clarity</div>
+        <div class="line"></div>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-6">
+
+        <!-- FOCUS 1 -->
+        <div class="tea-card">
+          <img src="Ashwagandha mint_Final.png" alt="ChitChatChai FOCUS 1 — Brahmi Scholar's Blend" class="tea-card-img" loading="lazy" decoding="async" />
+          <div class="tea-card-body">
+            <div class="tea-card-tag">WELLNESS SERIES</div>
+            <div class="tea-card-name">FOCUS 1</div>
+            <div class="tea-card-sub">ASHWAGANDHA MINT HERBAL TEA</div>
+            <p class="tea-card-desc">A storm in a teacup has never been this pleasant. This power-packed combination of Ashwagandha, mint, lemongrass and lemon peel gets you going. It helps you focus better, calm your senses and go the extra mile.</p>
+            <div class="tea-card-footer">
+              <span class="tea-card-format">Pyramid bags · Exam-kit packs</span>
+              <a href="contact.html?product=focus-1" class="tea-cta">Enquire</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- FOCUS 2 -->
+        <div class="tea-card">
+          <img src="OrangeCinamon_Final.png" alt="ChitChatChai FOCUS 2 — L-Theanine Earl Grey Pro" class="tea-card-img" loading="lazy" decoding="async" />
+          <div class="tea-card-body">
+            <div class="tea-card-tag">WELLNESS SERIES</div>
+            <div class="tea-card-name">FOCUS 2</div>
+            <div class="tea-card-sub">ORANGE CINNAMON BLACK TEA </div>
+            <p class="tea-card-desc">This tea packs a punch! Here’s a nutritional powerhouse with Nilgiri black tea, citrusy orange peel and sweet-spice cinnamon. Lighten your head and focus better with its intoxicating aroma and indulging brew.</p>
+            <div class="tea-card-footer">
+              <span class="tea-card-format">Pyramid bags · Corporate gifting</span>
+              <a href="contact.html?product=focus-2" class="tea-cta">Enquire</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ChitChat Distributor CTA -->
+    <div class="distributor-box mb-8 fade-in">
+      <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+        <div>
+          <h3 class="font-display text-2xl font-bold text-navy mb-2">Distribute ChitChatChai in Your Market</h3>
+          <p class="text-gray-600 text-sm max-w-xl">We are actively seeking retail distributors, e-commerce partners, café chains, hotel groups, and health food importers across UAE, UK, USA, Australia, Singapore, and Europe. MOQ from 500 units per SKU.</p>
+          <div class="flex flex-wrap gap-4 mt-4 text-xs text-gray-500">
+            <span class="flex items-center gap-1.5"><span class="text-gold">✓</span> FSSAI Certified</span>
+            <span class="flex items-center gap-1.5"><span class="text-gold">✓</span> Shelf-ready packaging</span>
+            <span class="flex items-center gap-1.5"><span class="text-gold">✓</span> Private label available</span>
+            <span class="flex items-center gap-1.5"><span class="text-gold">✓</span> Full-spectrum marketing support</span>
+          </div>
+        </div>
+        <div class="flex flex-col gap-3 flex-shrink-0">
+          <a href="contact.html?brand=chitchat" class="bg-navy text-white font-semibold px-8 py-3 rounded text-sm hover:opacity-90 transition text-center">Distribution Enquiry</a>
+          <a href="https://wa.me/919573212344?text=I%20want%20to%20distribute%20ChitChat%20Chai." target="_blank" rel="noopener noreferrer" class="bg-green-600 text-white font-semibold px-8 py-3 rounded text-sm hover:opacity-90 transition text-center flex items-center justify-center gap-2">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!--  KISSS BRAND SECTION                                               -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<section id="kisss" class="scroll-mt-20 pt-20 pb-8 bg-img-section dark-section" style="background:#0d0820;position:relative">
+  <img class="section-bg-img" src="https://images.unsplash.com/photo-1527960471264-932f39eb5846?w=1600&q=70" alt="" aria-hidden="true" style="opacity:0.30;mix-blend-mode:screen" loading="lazy" decoding="async" />
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+
+    <!-- Brand Identity Banner -->
+    <div class="brand-hero-kisss rounded-2xl overflow-hidden mb-16 fade-in border border-gold/20">
+      <div class="grid lg:grid-cols-2 gap-0">
+        <div class="relative min-h-72 lg:min-h-0 order-2 lg:order-1">
+          <img src="ZESTY LEMON-8.png" alt="KISSS carbonated botanical beverages" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+          <div class="absolute inset-0" style="background:linear-gradient(to left, #2d1045 0%, transparent 40%)"></div>
+          <div class="absolute top-6 left-6 bg-gold text-white text-xs font-bold px-3 py-1.5 rounded-full tracking-wider">FSSAI · BIS Certified</div>
+        </div>
+        <div class="p-10 lg:p-14 flex flex-col justify-center order-1 lg:order-2">
+          <div class="collection-badge mb-6">Est. 2025 · Andhra Pradesh, India</div>
+          <img src="KISSS Logo.png" alt="KISSS Beverages" style="height:54px;width:auto;object-fit:contain;margin-bottom:12px;display:block" onerror="this.style.display='none'" />
+          <h2 class="font-head text-5xl sm:text-6xl text-white mb-2 tracking-wider">KISSS</h2>
+          <p class="text-gold text-lg font-medium italic mb-6">"Feel Good, Sip Better."</p>
+          <p class="text-white/70 leading-relaxed mb-8 text-sm sm:text-base">
+            KISSS is India's answer to the global functional beverage revolution. Where Western energy drinks rely on synthetic caffeine and artificial flavours, KISSS harnesses ancient Indian botanical wisdom — jeera, kokum, lemon, hibiscus — into premium carbonated drinks that taste as good as they perform.
+          </p>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-5 mb-8">
+            <div class="text-center">
+              <div class="text-3xl font-head text-gold">4</div>
+              <div class="text-white/50 text-xs mt-1 tracking-wider uppercase">SKUs</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-head text-gold">0</div>
+              <div class="text-white/50 text-xs mt-1 tracking-wider uppercase">Artificial Colours</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-head text-gold">100%</div>
+              <div class="text-white/50 text-xs mt-1 tracking-wider uppercase">Botanical</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-head text-gold">Can</div>
+              <div class="text-white/50 text-xs mt-1 tracking-wider uppercase">&amp; Glass</div>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <a href="contact.html?brand=kisss" style="background:#6B21A8;color:white;" class="font-semibold px-6 py-2.5 rounded text-sm hover:opacity-90 transition">Become a Distributor</a>
+            <a href="https://wa.me/919573212344?text=I%27m%20interested%20in%20distributing%20KISSS%20beverages." target="_blank" rel="noopener noreferrer" class="border border-white/30 text-white font-medium px-6 py-2.5 rounded text-sm hover:bg-white/10 transition">WhatsApp Us</a>
+            <a href="https://www.drinkkisss.com/" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;border:1.5px solid rgba(255,255,255,0.5);color:white;font-weight:600;padding:10px 20px;border-radius:6px;font-size:0.875rem;text-decoration:none;transition:all 0.2s" onmouseover="this.style.background='rgba(255,255,255,0.12)'" onmouseout="this.style.background='transparent'">
+              Visit drinkkisss.com
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- KISSS products heading -->
+    <div class="text-center mb-12 fade-in">
+      <div class="collection-badge mb-4">Current Range — 4 SKUs</div>
+      <h3 class="font-display text-3xl sm:text-4xl font-bold text-white mb-4">The KISSS Range</h3>
+      <p class="text-white/60 max-w-2xl mx-auto text-sm leading-relaxed">Each KISSS variant is built around one hero botanical ingredient from India's culinary and medicinal heritage — carbonated for refreshment, never compromised on purity.</p>
+    </div>
+
+    <!-- KISSS 4 Products -->
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16 fade-in">
+
+      <!-- HIBISKY -->
+      <div class="kisss-card">
+        <img src="KISSS HIBISKY-1.jpeg" alt="KISSS HIBISKY — Hibiscus Botanical Fizz" class="kisss-card-img" loading="lazy" decoding="async" />
+        <div class="kisss-card-body">
+          <div class="kisss-card-tag">KISSS No.1</div>
+          <div class="kisss-card-name">HIBISKY</div>
+          <p class="kisss-card-desc">Deep ruby hibiscus calyces carbonated to perfection. Tartly sweet with floral depth and a Vitamin C punch. Think of it as Campari, minus the alcohol, plus 1000 years of Indian tradition. Best served over ice.</p>
+          <div class="kisss-card-footer">
+            <span class="kisss-badge">250ml · Can &amp; Glass</span>
+            <a href="contact.html?product=hibisky" class="kisss-cta">Enquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ZING JEERA -->
+      <div class="kisss-card">
+        <img src="ZING JEERA-1.jpeg" alt="KISSS ZING JEERA — Cumin Sparkle" class="kisss-card-img" loading="lazy" decoding="async" />
+        <div class="kisss-card-body">
+          <div class="kisss-card-tag">KISSS No.2</div>
+          <div class="kisss-card-name">ZING JEERA</div>
+          <p class="kisss-card-desc">Black cumin (Shah Jeera) extract with fresh ginger and a hint of black salt — carbonated into India's most distinctive and digestive-friendly sparkling drink. What your afternoon really needs.</p>
+          <div class="kisss-card-footer">
+            <span class="kisss-badge">250ml · Can &amp; Glass</span>
+            <a href="contact.html?product=zing-jeera" class="kisss-cta">Enquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ZESTY LEMON -->
+      <div class="kisss-card">
+        <img src="ZESTY LEMON-1.jpeg" alt="KISSS ZESTY LEMON — Nimbu Fizz" class="kisss-card-img" loading="lazy" decoding="async" />
+        <div class="kisss-card-body">
+          <div class="kisss-card-tag">KISSS No.3</div>
+          <div class="kisss-card-name">ZESTY LEMON</div>
+          <p class="kisss-card-desc">Cold-pressed Kagzi lemon juice, nimbu pani heritage, and a touch of Indian rock salt — elevated with fine carbonation. Clean, citrus-bright, and instantly thirst-quenching. Zero artificial flavour. Just lemon.</p>
+          <div class="kisss-card-footer">
+            <span class="kisss-badge">250ml · Can &amp; Glass</span>
+            <a href="contact.html?product=zesty-lemon" class="kisss-cta">Enquire</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ZALTY LEMON -->
+      <div class="kisss-card">
+        <img src="ZALTY LEMON-1.jpeg" alt="KISSS ZALTY LEMON — Salted Citrus Sparkle" class="kisss-card-img" loading="lazy" decoding="async" />
+        <div class="kisss-card-body">
+          <div class="kisss-card-tag">KISSS No.4</div>
+          <div class="kisss-card-name">ZALTY LEMON</div>
+          <p class="kisss-card-desc">Zesty Lemon's bolder sibling — electrolyte-forward with Himalayan pink salt, jeera and kala namak for a post-workout hydration drink rooted in the Indian sports nutrition tradition. Savoury-citrus. Surprisingly addictive.</p>
+          <div class="kisss-card-footer">
+            <span class="kisss-badge">250ml · Can &amp; Glass</span>
+            <a href="contact.html?product=zalty-lemon" class="kisss-cta">Enquire</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- KISSS Distributor CTA -->
+    <div class="fade-in mb-16" style="background:rgba(201,168,76,0.07);border:1px solid rgba(201,168,76,0.25);border-radius:12px;padding:32px">
+      <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+        <div>
+          <h3 class="font-display text-2xl font-bold text-white mb-2">Distribute KISSS in Your Territory</h3>
+          <p class="text-white/60 text-sm max-w-xl">We are looking for beverage distributors and importers across UAE, Saudi Arabia, UK, Malaysia, Singapore, and South Africa. Available in 250ml glass bottles and slim cans. MOQ negotiable for launch orders.</p>
+          <div class="flex flex-wrap gap-4 mt-4 text-xs text-white/50">
+            <span class="flex items-center gap-1.5"><span class="text-gold">✓</span> FSSAI &amp; BIS Certified</span>
+            <span class="flex items-center gap-1.5"><span class="text-gold">✓</span> Can &amp; glass packaging</span>
+            <span class="flex items-center gap-1.5"><span class="text-gold">✓</span> Private label available</span>
+            <span class="flex items-center gap-1.5"><span class="text-gold">✓</span> 12-month shelf life</span>
+          </div>
+        </div>
+        <div class="flex flex-col gap-3 flex-shrink-0">
+          <a href="contact.html?brand=kisss" class="bg-gold text-white font-semibold px-8 py-3 rounded text-sm hover:opacity-90 transition text-center">Distribution Enquiry</a>
+          <a href="https://wa.me/919573212344?text=I%20want%20to%20distribute%20KISSS%20beverages." target="_blank" rel="noopener noreferrer" class="bg-green-600 text-white font-semibold px-8 py-3 rounded text-sm hover:opacity-90 transition text-center flex items-center justify-center gap-2">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!--  BRAND COMPARISON / OVERVIEW                                       -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<section class="py-16 bg-navy">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-12 fade-in">
+      <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mb-4">Two Brands, One Vision</h2>
+      <p class="text-white/60 max-w-2xl mx-auto">Both brands are proudly incubated under PRODG Global's innovation wing — bridging India's botanical heritage with the world's growing demand for functional, authentic beverages.</p>
+    </div>
+    <div class="grid md:grid-cols-2 gap-6 fade-in">
+      <div style="background:rgba(26,58,42,0.4);border:1px solid rgba(201,168,76,0.2);border-radius:12px;padding:28px">
+        <div class="text-3xl mb-3">🍃</div>
+        <h3 class="font-display text-2xl font-bold text-white mb-2">ChitChatChai</h3>
+        <div class="text-gold text-xs font-semibold tracking-wider uppercase mb-4">Wellness Tea · 14 Blends</div>
+        <ul class="space-y-2 text-sm text-white/70">
+          <li class="flex items-start gap-2"><span class="text-gold mt-0.5">→</span> Mood-occasion-based SKU architecture</li>
+          <li class="flex items-start gap-2"><span class="text-gold mt-0.5">→</span> Ayurvedic formulations, certified botanicals</li>
+          <li class="flex items-start gap-2"><span class="text-gold mt-0.5">→</span> Pyramid bags, loose leaf, powder formats</li>
+          <li class="flex items-start gap-2"><span class="text-gold mt-0.5">→</span> B2C retail + B2B HoReCa channels</li>
+          <li class="flex items-start gap-2"><span class="text-gold mt-0.5">→</span> Founded by Tea Sommelier Vidya Valluru</li>
+        </ul>
+      </div>
+      <div style="background:rgba(26,10,46,0.6);border:1px solid rgba(201,168,76,0.2);border-radius:12px;padding:28px">
+        <div class="text-3xl mb-3">🫧</div>
+        <h3 class="font-display text-2xl font-bold text-white mb-2">KISSS</h3>
+        <div class="text-gold text-xs font-semibold tracking-wider uppercase mb-4">Carbonated Botanicals · 4 SKUs</div>
+        <ul class="space-y-2 text-sm text-white/70">
+          <li class="flex items-start gap-2"><span class="text-gold mt-0.5">→</span> Single hero-ingredient concept per SKU</li>
+          <li class="flex items-start gap-2"><span class="text-gold mt-0.5">→</span> No artificial colours, flavours, or preservatives</li>
+          <li class="flex items-start gap-2"><span class="text-gold mt-0.5">→</span> 250ml glass & slim-can formats</li>
+          <li class="flex items-start gap-2"><span class="text-gold mt-0.5">→</span> On-trade, convenience, and e-commerce channels</li>
+          <li class="flex items-start gap-2"><span class="text-gold mt-0.5">→</span> Electrolyte-forward, post-workout positioning</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!--  GOLD CTA BANNER                                                   -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<section class="py-16" style="background:#071528">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+    <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mb-4">Ready to Bring These Brands to Your Market?</h2>
+    <p class="text-white/70 mb-8 max-w-2xl mx-auto">Contact our Brand Partnerships team to discuss exclusivity windows, territory rights, MOQ flexibility, and co-branding options.</p>
+    <div class="flex flex-wrap justify-center gap-4">
+      <a href="contact.html" class="bg-gold text-white font-semibold px-8 py-3.5 rounded text-sm hover:opacity-90 transition">Start Distribution Enquiry</a>
+      <a href="https://wa.me/919573212344?text=I%27m%20interested%20in%20distributing%20your%20brands." target="_blank" rel="noopener noreferrer" class="border-2 border-gold text-gold font-semibold px-8 py-3.5 rounded text-sm hover:bg-gold hover:text-white transition flex items-center gap-2">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp Us
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!--  FOOTER                                                            -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<footer style="background:#071528">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-14">
+    <!-- Newsletter bar -->
+    <div class="rounded-2xl mb-10 px-6 sm:px-10 py-8 flex flex-col sm:flex-row items-center justify-between gap-6" style="background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.25)">
+      <div>
+        <div class="text-gold text-xs uppercase tracking-widest font-semibold mb-1">Stay Informed</div>
+        <div class="text-white font-display text-xl font-semibold">Export insights, trade alerts &amp; market intelligence</div>
+        <div class="text-white/65 text-xs mt-1">No spam. Unsubscribe anytime.</div>
+      </div>
+      <form action="https://formsubmit.co/hey@prodgglobal.com" method="POST" class="flex gap-2 w-full sm:w-auto" onsubmit="this.querySelector('button').textContent='Subscribed ✓';this.querySelector('button').disabled=true;">
+        <input type="hidden" name="_subject" value="Newsletter Signup &mdash; PRODG Global" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="email" name="email" placeholder="your@email.com" required class="form-input text-sm rounded px-4 py-2.5 flex-1 min-w-0 sm:w-56" style="background:rgba(255,255,255,0.08);border-color:rgba(201,168,76,0.3);color:#fff" />
+        <button type="submit" class="btn-gold px-5 py-2.5 rounded text-sm font-semibold whitespace-nowrap flex-shrink-0">Subscribe</button>
+      </form>
+    </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+      <div>
+                <div class="flex items-center gap-2 mb-4">
+          <img id="footerLogo" src="logo.png" alt="PRODG Global" class="h-9 w-auto object-contain" />
+        </div>
+        <p class="text-white/50 text-sm leading-relaxed">B2B export partner and consumer brand incubator. Andhra Pradesh, India.</p>
+        <div class="flex gap-3 mt-5">
+          <a href="https://www.linkedin.com/company/prodg-global" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded flex items-center justify-center" style="background:rgba(255,255,255,0.08)" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="#0A66C2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="https://wa.me/919573212344" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded flex items-center justify-center" style="background:rgba(255,255,255,0.08)" aria-label="WhatsApp">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+          <a href="mailto:hey@prodgglobal.com" class="w-9 h-9 rounded flex items-center justify-center" style="background:rgba(255,255,255,0.08)" aria-label="Email">
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="#C9A84C" stroke-width="2"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold text-sm mb-4 tracking-wider">Our Brands</h4>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="#chitchat" class="text-white/50 hover:text-gold transition-colors">ChitChatChai — Teas</a></li>
+          <li><a href="#cheer" class="text-white/50 hover:text-gold transition-colors">Cheer Collection</a></li>
+          <li><a href="#unwind" class="text-white/50 hover:text-gold transition-colors">Unwind Collection</a></li>
+          <li><a href="#ignite" class="text-white/50 hover:text-gold transition-colors">Ignite Collection</a></li>
+          <li><a href="#kisss" class="text-white/50 hover:text-gold transition-colors">KISSS — Beverages</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold text-sm mb-4 tracking-wider">Export Products</h4>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="products.html#ch01" class="text-white/50 hover:text-gold transition-colors">Fresh &amp; Frozen Produce</a></li>
+          <li><a href="products.html#ch02" class="text-white/50 hover:text-gold transition-colors">Teas &amp; Beverages</a></li>
+          <li><a href="products.html#ch05" class="text-white/50 hover:text-gold transition-colors">Spices &amp; Condiments</a></li>
+          <li><a href="products.html#ch04" class="text-white/50 hover:text-gold transition-colors">Honey &amp; Jaggery</a></li>
+          <li><a href="products.html" class="text-white/50 hover:text-gold transition-colors">All 6 Categories →</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold text-sm mb-4 tracking-wider">Contact</h4>
+        <ul class="space-y-2.5 text-sm text-white/50">
+          <li class="flex items-start gap-2">
+            <svg class="w-4 h-4 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="#C9A84C" stroke-width="2"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            Andhra Pradesh, India
+          </li>
+          <li class="flex items-center gap-2">
+            <svg class="w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="#C9A84C" stroke-width="2"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            <a href="mailto:hey@prodgglobal.com" class="hover:text-gold">hey@prodgglobal.com</a>
+          </li>
+          <li class="flex items-center gap-2">
+            <svg class="w-4 h-4 flex-shrink-0" fill="#25D366" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            <a href="https://wa.me/919573212344" class="hover:text-gold">+91 95732 12344</a>
+          </li>
+          <li class="flex items-start gap-2 text-white/65 text-sm leading-relaxed"><svg class="w-4 h-4 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="#C9A84C" stroke-width="2"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg><span>Flat No. 40-5-3-1B (F-1), Municipal Employees Colony Road, Landmark Pride, Moghalrajpuram, Vijayawada, NTR, Andhra Pradesh 520010</span></li>
+          <li class="mt-4">
+            <a href="contact.html" class="inline-block bg-gold text-navy font-semibold px-5 py-2.5 rounded text-sm hover:opacity-90 transition">Get in Touch →</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <p class="text-white/50 text-xs">© 2025 PRODG Global | PRODG BOTANICALS PRIVATE LIMITED. All rights reserved.</p>
+      <div class="flex gap-5 text-xs text-white/50">
+        <a href="products.html" class="hover:text-gold">Products</a>
+        <a href="capabilities.html" class="hover:text-gold">Capabilities</a>
+        <a href="markets.html" class="hover:text-gold">Markets</a>
+        <a href="contact.html" class="hover:text-gold">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- NEWSLETTER POPUP -->
+<div id="newsletterPopup" role="dialog" aria-modal="true" aria-label="Newsletter signup">
+  <div class="newsletter-box">
+    <button class="newsletter-close" aria-label="Close">&times;</button>
+    <div style="background:linear-gradient(135deg,#071528,#0B1F3A);padding:28px 28px 20px">
+      <div class="text-gold text-xs uppercase tracking-widest font-semibold mb-2">Export Intelligence</div>
+      <div class="font-display text-2xl font-bold text-white leading-tight">Stay ahead of<br/><em class="text-gold">global trade trends</em></div>
+      <p class="text-white/55 text-xs mt-2 leading-relaxed">Market intelligence, sourcing guides &amp; trade alerts — delivered to your inbox.</p>
+    </div>
+    <div class="px-8 py-6">
+      <form action="https://formsubmit.co/hey@prodgglobal.com" method="POST" onsubmit="this.querySelector('button').textContent='Subscribed ✓';this.querySelector('button').disabled=true;">
+        <input type="hidden" name="_subject" value="Newsletter Signup — PRODG Global" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="text" name="name" placeholder="Your name" class="form-input mb-3 text-sm" />
+        <input type="email" name="email" placeholder="Business email address" required class="form-input mb-4 text-sm" />
+        <button type="submit" class="btn-gold w-full py-3 rounded text-sm font-semibold">Get Export Insights →</button>
+      </form>
+      <p class="text-center text-xs mt-3" style="color:rgba(11,31,58,0.4)">No spam. Unsubscribe anytime. <button data-nl-close class="underline cursor-pointer" style="background:none;border:none;color:inherit;font-size:inherit">Dismiss</button></p>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
