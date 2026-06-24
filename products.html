@@ -8,12 +8,7 @@
   <meta name="description" content="Explore PRODG Global's complete export range: fresh &amp; frozen produce, spices, rice, tea, botanical extracts, honey, plant proteins, and plant proteins. APEDA certified." />
   <meta name="keywords" content="Indian food exporter, basmati rice exporter India, chilli powder exporter, mango pulp exporter India, frozen vegetable exporter, tea exporter India, soya chunks exporter, Indian  plant proteins exporter India" />
   <link rel="canonical" href="https://prodgglobal.com/products.html" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: { extend: { colors: { navy: { DEFAULT: '#0B1F3A', dark: '#071528' }, gold: { DEFAULT: '#C9A84C' }, cream: '#FAF7F2' }, fontFamily: { display: ['Cormorant Garamond','serif'], sans: ['DM Sans','sans-serif'], head: ['Bebas Neue','cursive'] } } }
-    }
-  </script>
+  <link rel="stylesheet" href="css/tailwind.css">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
@@ -31,19 +26,16 @@
     .spec-row { display:flex; gap:.5rem; flex-wrap:wrap; margin-top:.6rem; }
     .spec-item { background:#FAF7F2; border-radius:.4rem; padding:.2rem .6rem; font-size:.68rem; color:rgba(11,31,58,.65); }
   </style>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://prodgglobal.com/"},{"@type":"ListItem","position":2,"name":"Products"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ItemList","numberOfItems":6,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Product","name":"Spices","description":"Whole, ground, and blended spices - ASTA-grade with full COA documentation.","category":"Spices & Seasonings","url":"https://prodgglobal.com/products.html#spices"}},{"@type":"ListItem","position":2,"item":{"@type":"Product","name":"Fresh, Frozen & Pulp","description":"Mangoes, IQF fruits, frozen vegetables, mango pulp with cold chain logistics.","category":"Fresh & Frozen Produce","url":"https://prodgglobal.com/products.html#fresh-frozen"}},{"@type":"ListItem","position":3,"item":{"@type":"Product","name":"Tea & Botanicals","description":"Green, black, flavoured teas and herbal botanicals from Assam, Darjeeling and Nilgiri.","category":"Tea & Botanicals","url":"https://prodgglobal.com/products.html#tea-botanicals"}},{"@type":"ListItem","position":4,"item":{"@type":"Product","name":"Honey & Sweeteners","description":"NMR-tested, MRL-compliant multifloral honey; jaggery and coconut sugar.","category":"Honey & Sweeteners","url":"https://prodgglobal.com/products.html#honey"}},{"@type":"ListItem","position":5,"item":{"@type":"Product","name":"Rice & Grains","description":"Basmati (1121, 1509, Traditional), non-Basmati rice, millets, quinoa.","category":"Rice & Grains","url":"https://prodgglobal.com/products.html#rice"}},{"@type":"ListItem","position":6,"item":{"@type":"Product","name":"Plant-Based Proteins","description":"TVP, soy protein isolate, soya chunks - Non-GMO verified.","category":"Plant-Based Proteins","url":"https://prodgglobal.com/products.html#proteins"}}]}
+</script>
+
 </head>
 <body>
-
-<!-- PAGE LOADER -->
-<div id="pageLoader" aria-hidden="true">
-  <img src="logo.png" alt="" class="loader-logo h-16 w-auto object-contain mb-2" onerror="this.style.display='none'" />
-  <div class="text-gold font-head tracking-widest text-sm mt-2" style="font-family:'Bebas Neue',cursive;letter-spacing:0.25em">PRODG GLOBAL</div>
-  <div class="loader-bar-track"><div class="loader-bar-fill"></div></div>
-</div>
-
-<!-- CUSTOM CURSOR (desktop only) -->
-<div class="cursor-ring" aria-hidden="true"></div>
-<div class="cursor-dot"  aria-hidden="true"></div>
 
 <!-- FLOATING WHATSAPP -->
 <a href="https://wa.me/919573212344?text=Hello%2C%20I%20am%20interested%20in%20your%20export%20products." target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Chat on WhatsApp">
@@ -86,6 +78,13 @@
     </div>
     <div class="px-6 pb-5"><a href="contact.html" class="block text-center bg-gold text-navy text-sm font-semibold px-6 py-3 rounded">Request a Quote</a></div>
   </div>
+</nav>
+<nav aria-label="Breadcrumb" class="bg-navy-light py-2 px-4">
+  <ol class="flex items-center gap-2 text-sm text-white/60">
+    <li><a href="/" class="hover:text-gold transition-colors">Home</a></li>
+    <li aria-hidden="true">/</li>
+    <li class="text-gold font-medium">Products</li>
+  </ol>
 </nav>
 
 <!-- PAGE HERO -->

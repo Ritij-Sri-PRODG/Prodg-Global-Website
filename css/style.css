@@ -155,21 +155,6 @@ select.form-input { appearance: none; background-image: url("data:image/svg+xml,
    LUXURY REVAMP — Phase 1 additions
    ============================================================ */
 
-/* ── 1A. Custom Luxury Cursor ── */
-.cursor-ring {
-  position: fixed; top: 0; left: 0; pointer-events: none; z-index: 99999;
-  width: 36px; height: 36px; border: 1.5px solid rgba(201,168,76,0.7);
-  border-radius: 50%; transform: translate(-50%,-50%);
-  transition: width 0.25s, height 0.25s, border-color 0.25s, opacity 0.25s;
-}
-.cursor-dot {
-  position: fixed; top: 0; left: 0; pointer-events: none; z-index: 99999;
-  width: 6px; height: 6px; background: #C9A84C; border-radius: 50%;
-  transform: translate(-50%,-50%); transition: opacity 0.2s;
-}
-.cursor-ring.hovered { width: 54px; height: 54px; border-color: #C9A84C; opacity: 0.85; }
-@media (pointer: coarse) { .cursor-ring, .cursor-dot { display: none !important; } }
-
 /* ── 1B. Text Animations ── */
 .char-reveal .char {
   display: inline-block; opacity: 0; transform: translateY(38px) rotate(2deg);
@@ -276,36 +261,6 @@ select.form-input { appearance: none; background-image: url("data:image/svg+xml,
   opacity: 0.20;
 }
 
-/* ── 1J. Chapter Background Sections ── */
-.chapter-bg-stripe > *:not(.chapter-bg-img) { position: relative; z-index: 1; }
-
-/* ── 1I. Page Loader ── */
-#pageLoader {
-  position: fixed; inset: 0; z-index: 999999; background: #071528;
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
-  transition: opacity 0.6s ease, visibility 0.6s ease; visibility: visible;
-}
-#pageLoader.done { opacity: 0; visibility: hidden; }
-.loader-logo { animation: pulse-logo 1.4s ease-in-out infinite; }
-@keyframes pulse-logo { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.6;transform:scale(0.95)} }
-.loader-bar-track {
-  width: 140px; height: 2px; background: rgba(201,168,76,0.2);
-  border-radius: 2px; margin-top: 22px; overflow: hidden;
-}
-.loader-bar-fill {
-  height: 100%; background: #C9A84C; border-radius: 2px;
-  animation: loader-fill 1.1s ease-in-out forwards;
-}
-@keyframes loader-fill { from { width: 0; } to { width: 100%; } }
-
-/* ── 1J. Chapter Background Sections ── */
-.chapter-bg-stripe { position: relative; overflow: hidden; }
-.chapter-bg-stripe > .chapter-bg-img {
-  position: absolute; inset: 0; width: 100%; height: 100%;
-  object-fit: cover; pointer-events: none; z-index: 0;
-}
-.chapter-bg-stripe > *:not(.chapter-bg-img) { position: relative; z-index: 1; }
-
 /* ── Ken Burns — GPU-only (transform+opacity) ── */
 @keyframes kenburns {
   0%   { transform: scale(1)    translate3d(0,0,0); }
@@ -346,8 +301,7 @@ select.form-input { appearance: none; background-image: url("data:image/svg+xml,
 .float-anim,
 .hero-stat-float,
 .marquee-track,
-.cursor-ring,
-.cursor-dot { will-change: transform, opacity; contain: layout style; }
+.marquee-track { will-change: transform, opacity; contain: layout style; }
 
 /* Contain repaints on heavy sections */
 .bg-img-section,
@@ -356,9 +310,6 @@ select.form-input { appearance: none; background-image: url("data:image/svg+xml,
 
 /* Reduce animation complexity on mobile */
 @media (max-width: 768px) {
-  /* Disable cursor on mobile (already hidden, belt-and-suspenders) */
-  .cursor-ring, .cursor-dot { display: none !important; }
-
   /* Ken Burns: static on mobile to save GPU */
   .kenburns { animation: none !important; }
 

@@ -10,46 +10,22 @@
   <meta property="og:title" content="PRODG Global | Multi-Category Indian Export Company" />
   <meta property="og:description" content="6 product categories. Research-backed exports to 30+ countries. APEDA &amp; FSSAI certified. Your trusted B2B export partner from India." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://prodgglobal.com/hero-7.png" />
+  <meta property="og:image" content="https://prodgglobal.com/hero-7.webp" />
   <meta property="og:url" content="https://prodgglobal.com/" />
   <link rel="canonical" href="https://prodgglobal.com/" />
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            navy:  { DEFAULT: '#0B1F3A', light: '#122847', dark: '#071528' },
-            gold:  { DEFAULT: '#C9A84C', light: '#E2C574', dark: '#A88328' },
-            cream: '#FAF7F2'
-          },
-          fontFamily: {
-            display: ['Cormorant Garamond', 'serif'],
-            sans:    ['DM Sans', 'sans-serif'],
-            head:    ['Bebas Neue', 'cursive']
-          }
-        }
-      }
-    }
-  </script>
+  <link rel="stylesheet" href="css/tailwind.css">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"PRODG Global","url":"https://prodgglobal.com/","logo":"https://prodgglobal.com/logo.png","image":"https://prodgglobal.com/hero-7.webp","description":"India research-backed B2B export organisation serving 30+ countries.","foundingDate":"2023","founders":[{"@type":"Person","name":"Poorna Tej Valluru","jobTitle":"Founder"},{"@type":"Person","name":"Vidya Valluru","jobTitle":"Co-Founder"}],"address":{"@type":"PostalAddress","streetAddress":"Flat No. 40-5-3-1B (F-1), Municipal Employees Colony Road, Landmark Pride, Moghalrajpuram","addressLocality":"Vijayawada","addressRegion":"Andhra Pradesh","postalCode":"520010","addressCountry":"IN"},"contactPoint":{"@type":"ContactPoint","telephone":"+91-95732-12344","email":"hey@prodgglobal.com","contactType":"sales","availableLanguage":["English","Telugu","Hindi"]},"sameAs":["https://www.linkedin.com/company/prodg-global"]}
+</script>
+
 </head>
 <body>
-
-<!-- PAGE LOADER -->
-<div id="pageLoader" aria-hidden="true">
-  <img src="logo.png" alt="" class="loader-logo h-16 w-auto object-contain mb-2" onerror="this.style.display='none'" />
-  <div class="text-gold font-head tracking-widest text-sm mt-2" style="font-family:'Bebas Neue',cursive;letter-spacing:0.25em">PRODG GLOBAL</div>
-  <div class="loader-bar-track"><div class="loader-bar-fill"></div></div>
-</div>
-
-<!-- CUSTOM CURSOR (desktop only) -->
-<div class="cursor-ring" aria-hidden="true"></div>
-<div class="cursor-dot"  aria-hidden="true"></div>
 
 <!-- FLOATING WHATSAPP -->
 <a href="https://wa.me/919573212344?text=Hello%2C%20I%20am%20interested%20in%20your%20export%20products." target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Chat on WhatsApp">
@@ -111,7 +87,10 @@
 <!-- HERO -->
 <section class="min-h-screen flex items-center pt-20 pb-16" style="position:relative;overflow:hidden;background:#071528">
   <!-- hero-7 Ken Burns background -->
-  <img src="/hero-7.png" alt="" aria-hidden="true" class="kenburns" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0.62;z-index:0" loading="eager" decoding="async" />
+  <picture>
+    <source srcset="/hero-7.webp" type="image/webp">
+    <img src="/hero-7.png" alt="" aria-hidden="true" class="kenburns" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0.62;z-index:0" loading="eager" decoding="async" />
+  </picture>
   <!-- dark gradient overlay -->
   <div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(7,21,40,0.55) 0%,rgba(11,31,58,0.50) 55%,rgba(7,21,40,0.52) 100%);z-index:1"></div>
   <!-- blue highlight layer -->
@@ -990,6 +969,6 @@ TESTIMONIALS-OFF-->
   </div>
 </div>
 
-<script src="js/main.js"></script>
+<script src="js/main.js" defer></script>
 </body>
 </html>
