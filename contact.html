@@ -8,12 +8,7 @@
   <meta name="description" content="Submit an export enquiry to PRODG Global. Get a custom quote for spices, teas, frozen produce, rice, honey, and more. APEDA certified B2B exporter from India." />
   <meta name="keywords" content="Indian export RFQ, request quote Indian exporter, B2B food export enquiry India, PRODG Global contact, Indian spice exporter quote, wholesale Indian products" />
   <link rel="canonical" href="https://prodgglobal.com/contact.html" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: { extend: { colors: { navy: { DEFAULT: '#0B1F3A', dark: '#071528' }, gold: { DEFAULT: '#C9A84C' }, cream: '#FAF7F2' }, fontFamily: { display: ['Cormorant Garamond','serif'], sans: ['DM Sans','sans-serif'], head: ['Bebas Neue','cursive'] } } }
-    }
-  </script>
+  <link rel="stylesheet" href="css/tailwind.css">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
@@ -62,19 +57,13 @@
     #formSuccess { display: none; }
     #formSuccess.visible { display: flex; }
   </style>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://prodgglobal.com/"},{"@type":"ListItem","position":2,"name":"Contact"}]}
+</script>
+
 </head>
 <body>
-
-<!-- PAGE LOADER -->
-<div id="pageLoader" aria-hidden="true">
-  <img src="logo.png" alt="" class="loader-logo h-16 w-auto object-contain mb-2" onerror="this.style.display='none'" />
-  <div class="text-gold font-head tracking-widest text-sm mt-2" style="font-family:'Bebas Neue',cursive;letter-spacing:0.25em">PRODG GLOBAL</div>
-  <div class="loader-bar-track"><div class="loader-bar-fill"></div></div>
-</div>
-
-<!-- CUSTOM CURSOR (desktop only) -->
-<div class="cursor-ring" aria-hidden="true"></div>
-<div class="cursor-dot"  aria-hidden="true"></div>
 
 <!-- WhatsApp Float -->
 <a href="https://wa.me/919573212344?text=Hello%2C%20I%20am%20interested%20in%20your%20export%20products." target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Chat on WhatsApp">
@@ -116,6 +105,13 @@
       <a href="contact.html"      class="text-gold text-sm font-semibold">Request Quote →</a>
     </div>
   </div>
+</nav>
+<nav aria-label="Breadcrumb" class="bg-navy-light py-2 px-4">
+  <ol class="flex items-center gap-2 text-sm text-white/60">
+    <li><a href="/" class="hover:text-gold transition-colors">Home</a></li>
+    <li aria-hidden="true">/</li>
+    <li class="text-gold font-medium">Contact</li>
+  </ol>
 </nav>
 
 <!-- ═══════════════════════════════════════════════════════════════════ -->
@@ -724,6 +720,6 @@
   </div>
 </div>
 
-<script src="js/main.js"></script>
+<script src="js/main.js" defer></script>
 </body>
 </html>

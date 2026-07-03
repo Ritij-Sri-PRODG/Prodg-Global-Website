@@ -194,36 +194,7 @@
    LUXURY REVAMP — Phase 2 additions
    ============================================================ */
 
-/* ── 2A. Custom Luxury Cursor ── */
-(function () {
-  if (window.matchMedia('(pointer: coarse)').matches) return;
-  var ring = document.querySelector('.cursor-ring');
-  var dot  = document.querySelector('.cursor-dot');
-  if (!ring || !dot) return;
-  var mx = window.innerWidth / 2, my = window.innerHeight / 2;
-  var rx = mx, ry = my;
-  var rafId = null;
-  document.addEventListener('mousemove', function (e) { mx = e.clientX; my = e.clientY; });
-  document.querySelectorAll('a,button,[data-tilt]').forEach(function (el) {
-    el.addEventListener('mouseenter', function () { ring.classList.add('hovered'); });
-    el.addEventListener('mouseleave', function () { ring.classList.remove('hovered'); });
-  });
-  function loopCursor() {
-    rx += (mx - rx) * 0.12;
-    ry += (my - ry) * 0.12;
-    ring.style.transform = 'translate3d(' + (rx - 16) + 'px,' + (ry - 16) + 'px,0)';
-    dot.style.transform  = 'translate3d(' + (mx - 4)  + 'px,' + (my - 4)  + 'px,0)';
-    rafId = requestAnimationFrame(loopCursor);
-  }
-  function startLoop() { if (!rafId) rafId = requestAnimationFrame(loopCursor); }
-  function stopLoop()  { if (rafId)  { cancelAnimationFrame(rafId); rafId = null; } }
-  document.addEventListener('visibilitychange', function () {
-    document.hidden ? stopLoop() : startLoop();
-  });
-  startLoop();
-}());
-
-/* ── 2B. Text Animation Engine (char + word split) ── */
+/* ── 2E. 3D Tilt on Cards ── */
 (function () {
   document.querySelectorAll('.char-reveal').forEach(function (el) {
     var text = el.textContent;
@@ -323,17 +294,7 @@
   }
 }());
 
-/* ── 2G. Page Loader Dismiss ── */
-(function () {
-  var loader = document.getElementById('pageLoader');
-  if (!loader) return;
-  function dismiss() { loader.classList.add('done'); setTimeout(function () { loader.style.display = 'none'; }, 660); }
-  if (document.readyState === 'complete') { setTimeout(dismiss, 700); }
-  else { window.addEventListener('load', function () { setTimeout(dismiss, 350); }); }
-  setTimeout(dismiss, 1600); /* safety fallback */
-}());
-
-/* ── 2H. Newsletter Popup ── */
+/* ── 2E. 3D Tilt on Cards ── */
 (function () {
   var popup = document.getElementById('newsletterPopup');
   if (!popup) return;
